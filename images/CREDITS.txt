@@ -1,0 +1,12 @@
+rice: Wikipedia: https://en.wikipedia.org/wiki/Rice
+wheat-flour: Wikipedia: https://en.wikipedia.org/wiki/Flour
+potato: Wikipedia: https://en.wikipedia.org/wiki/Potato
+lentils-masur: Wikipedia: https://en.wikipedia.org/wiki/Lentil
+eggs: Wikipedia: https://en.wikipedia.org/wiki/Egg_as_food
+chicken: Wikipedia: https://en.wikipedia.org/wiki/Chicken_as_food
+fish: Wikipedia: https://en.wikipedia.org/wiki/Pangasius
+soybean-oil: Wikipedia: https://en.wikipedia.org/wiki/Soybean_oil
+sugar: Wikipedia: https://en.wikipedia.org/wiki/Sugar
+onion: Wikipedia: https://en.wikipedia.org/wiki/Onion
+green-papaya: Wikipedia: https://en.wikipedia.org/wiki/Papaya
+bottle-gourd: Wikipedia: https://en.wikipedia.org/wiki/Calabash
