@@ -1,0 +1,887 @@
+division,district,category,product,unit,price_bdt,price_date,markets
+Barisal,Barguna,cereals and tubers,"Potatoes (Holland, white)",KG,14.5,2026-02-15,1
+Barisal,Barguna,cereals and tubers,Wheat flour,KG,60.0,2026-08-15,2
+Barisal,Barguna,"meat, fish and eggs",Eggs (brown),1 piece,10.9,2026-07-15,2
+Barisal,Barguna,"meat, fish and eggs","Fish (live, pangasius)",KG,260.0,2026-07-15,1
+Barisal,Barguna,miscellaneous food,Sugar,KG,102.5,2026-07-15,2
+Barisal,Barguna,oil and fats,Oil (palm),L,169.0,2026-07-15,2
+Barisal,Barguna,oil and fats,"Oil (soybean, fortified)",L,189.0,2026-07-15,2
+Barisal,Barguna,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,2
+Barisal,Barguna,vegetables and fruits,Chili (green),KG,160.6,2026-07-15,2
+Barisal,Barguna,vegetables and fruits,"Garlic (imported, China)",KG,134.8,2026-07-15,2
+Barisal,Barguna,vegetables and fruits,"Onions (imported, China)",KG,62.2,2026-01-15,1
+Barisal,Barguna,vegetables and fruits,Papaya (green),KG,36.8,2026-07-15,2
+Barisal,Barguna,vegetables and fruits,Snake gourd,KG,43.6,2026-07-15,2
+Barisal,Barguna,vegetables and fruits,Spinach (malabar),KG,36.8,2025-10-15,1
+Barisal,Barguna,vegetables and fruits,Spinach (red),KG,32.0,2025-12-15,1
+Barisal,Barisal,cereals and tubers,Rice (coarse),KG,57.0,2026-07-15,1
+Barisal,Barisal,cereals and tubers,Wheat flour,KG,52.5,2026-08-15,1
+Barisal,Barisal,"meat, fish and eggs",Eggs (brown),1 piece,10.6,2026-07-15,1
+Barisal,Barisal,"meat, fish and eggs","Fish (live, pangasius)",KG,215.0,2026-07-15,1
+Barisal,Barisal,"meat, fish and eggs","Meat (chicken, broiler)",KG,166.6,2026-07-15,1
+Barisal,Barisal,miscellaneous food,Sugar,KG,99.9,2026-07-15,1
+Barisal,Barisal,oil and fats,Oil (palm),L,164.5,2026-07-15,1
+Barisal,Barisal,oil and fats,"Oil (soybean, fortified)",L,179.5,2026-07-15,1
+Barisal,Barisal,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Barisal,Barisal,vegetables and fruits,Chili (green),KG,109.5,2026-07-15,1
+Barisal,Barisal,vegetables and fruits,"Garlic (imported, China)",KG,125.0,2026-07-15,1
+Barisal,Barisal,vegetables and fruits,Gourd (bottle),KG,45.5,2026-07-15,1
+Barisal,Barisal,vegetables and fruits,Papaya (green),KG,29.0,2026-07-15,1
+Barisal,Barisal,vegetables and fruits,Snake gourd,KG,55.0,2025-12-15,1
+Barisal,Barisal,vegetables and fruits,Spinach (malabar),KG,38.7,2026-07-15,1
+Barisal,Barisal,vegetables and fruits,Spinach (red),KG,30.8,2026-07-15,1
+Barisal,Bhola,cereals and tubers,Rice (coarse),KG,47.5,2025-12-15,1
+Barisal,Bhola,"meat, fish and eggs",Eggs (brown),1 piece,10.2,2026-07-15,1
+Barisal,Bhola,"meat, fish and eggs","Meat (chicken, broiler)",KG,164.9,2026-07-15,1
+Barisal,Bhola,miscellaneous food,Sugar,KG,107.0,2026-07-15,1
+Barisal,Bhola,oil and fats,"Oil (soybean, fortified)",L,187.0,2026-07-15,1
+Barisal,Bhola,pulses and nuts,Lentils (masur),KG,81.0,2026-07-15,1
+Barisal,Bhola,vegetables and fruits,Chili (green),KG,130.6,2026-07-15,1
+Barisal,Bhola,vegetables and fruits,"Garlic (imported, China)",KG,127.0,2026-07-15,1
+Barisal,Bhola,vegetables and fruits,Gourd (bottle),KG,22.1,2026-07-15,1
+Barisal,Bhola,vegetables and fruits,"Onions (imported, China)",KG,52.5,2026-02-15,1
+Barisal,Bhola,vegetables and fruits,Papaya (green),KG,25.8,2026-07-15,1
+Barisal,Bhola,vegetables and fruits,Snake gourd,KG,34.1,2026-07-15,1
+Barisal,Bhola,vegetables and fruits,Spinach (malabar),KG,30.1,2026-07-15,1
+Barisal,Jhalokati,cereals and tubers,Rice (coarse),KG,48.6,2026-07-15,1
+Barisal,Jhalokati,cereals and tubers,Wheat flour,KG,54.5,2026-08-15,1
+Barisal,Jhalokati,"meat, fish and eggs",Eggs (brown),1 piece,10.4,2026-07-15,1
+Barisal,Jhalokati,"meat, fish and eggs","Fish (live, pangasius)",KG,195.0,2026-07-15,1
+Barisal,Jhalokati,"meat, fish and eggs","Meat (chicken, broiler)",KG,176.1,2026-07-15,1
+Barisal,Jhalokati,miscellaneous food,Sugar,KG,101.0,2026-07-15,1
+Barisal,Jhalokati,oil and fats,Oil (palm),L,171.0,2026-07-15,1
+Barisal,Jhalokati,oil and fats,"Oil (soybean, fortified)",L,189.5,2026-07-15,1
+Barisal,Jhalokati,pulses and nuts,Lentils (masur),KG,89.0,2026-07-15,1
+Barisal,Jhalokati,vegetables and fruits,Chili (green),KG,177.4,2026-07-15,1
+Barisal,Jhalokati,vegetables and fruits,"Garlic (imported, China)",KG,141.3,2026-07-15,1
+Barisal,Jhalokati,vegetables and fruits,Gourd (bottle),KG,32.5,2026-07-15,1
+Barisal,Jhalokati,vegetables and fruits,"Onions (imported, China)",KG,64.3,2026-01-15,1
+Barisal,Jhalokati,vegetables and fruits,Papaya (green),KG,30.1,2026-07-15,1
+Barisal,Jhalokati,vegetables and fruits,Snake gourd,KG,45.2,2026-07-15,1
+Barisal,Jhalokati,vegetables and fruits,Spinach (malabar),KG,32.5,2026-07-15,1
+Barisal,Jhalokati,vegetables and fruits,Spinach (red),KG,22.5,2026-02-15,1
+Barisal,Pirojpur,cereals and tubers,Rice (coarse),KG,50.2,2026-07-15,2
+Barisal,Pirojpur,cereals and tubers,Wheat flour,KG,58.8,2026-08-15,1
+Barisal,Pirojpur,"meat, fish and eggs",Eggs (brown),1 piece,10.8,2026-07-15,2
+Barisal,Pirojpur,miscellaneous food,Sugar,KG,107.5,2026-07-15,1
+Barisal,Pirojpur,oil and fats,Oil (palm),L,163.8,2026-09-15,2
+Barisal,Pirojpur,oil and fats,"Oil (soybean, fortified)",L,188.2,2026-09-15,2
+Barisal,Pirojpur,pulses and nuts,Lentils (masur),KG,85.0,2026-07-15,2
+Barisal,Pirojpur,vegetables and fruits,Chili (green),KG,167.0,2026-07-15,1
+Barisal,Pirojpur,vegetables and fruits,"Garlic (imported, China)",KG,151.0,2026-07-15,2
+Barisal,Pirojpur,vegetables and fruits,"Onions (imported, China)",KG,60.2,2026-01-15,1
+Barisal,Pirojpur,vegetables and fruits,Papaya (green),KG,34.2,2026-07-15,2
+Barisal,Pirojpur,vegetables and fruits,Snake gourd,KG,50.4,2026-07-15,2
+Chittagong,Bandarban,cereals and tubers,Wheat flour,KG,58.5,2026-08-15,2
+Chittagong,Bandarban,"meat, fish and eggs",Eggs (brown),1 piece,10.7,2026-07-15,1
+Chittagong,Bandarban,"meat, fish and eggs","Fish (live, pangasius)",KG,165.0,2026-07-15,1
+Chittagong,Bandarban,miscellaneous food,Sugar,KG,103.4,2026-07-15,2
+Chittagong,Bandarban,oil and fats,Oil (palm),L,165.2,2026-07-15,2
+Chittagong,Bandarban,oil and fats,"Oil (soybean, fortified)",L,191.0,2026-07-15,1
+Chittagong,Bandarban,pulses and nuts,Lentils (masur),KG,106.2,2026-07-15,2
+Chittagong,Bandarban,vegetables and fruits,Chili (green),KG,140.7,2026-07-15,1
+Chittagong,Bandarban,vegetables and fruits,"Garlic (imported, China)",KG,127.2,2026-07-15,2
+Chittagong,Bandarban,vegetables and fruits,Gourd (bottle),KG,25.4,2026-07-15,1
+Chittagong,Bandarban,vegetables and fruits,"Onions (imported, China)",KG,72.5,2026-07-15,2
+Chittagong,Bandarban,vegetables and fruits,Papaya (green),KG,37.3,2026-07-15,1
+Chittagong,Bandarban,vegetables and fruits,Snake gourd,KG,43.8,2026-07-15,2
+Chittagong,Bandarban,vegetables and fruits,Spinach (malabar),KG,40.7,2026-07-15,1
+Chittagong,Brahamanbaria,cereals and tubers,Wheat flour,KG,56.4,2026-08-15,2
+Chittagong,Brahamanbaria,"meat, fish and eggs",Eggs (brown),1 piece,10.8,2026-07-15,2
+Chittagong,Brahamanbaria,"meat, fish and eggs","Meat (chicken, broiler)",KG,172.2,2026-07-15,1
+Chittagong,Brahamanbaria,miscellaneous food,Sugar,KG,107.5,2026-07-15,2
+Chittagong,Brahamanbaria,oil and fats,Oil (palm),L,169.8,2026-07-15,1
+Chittagong,Brahamanbaria,oil and fats,"Oil (soybean, fortified)",L,189.0,2026-07-15,2
+Chittagong,Brahamanbaria,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,2
+Chittagong,Brahamanbaria,vegetables and fruits,Chili (green),KG,175.4,2026-07-15,2
+Chittagong,Brahamanbaria,vegetables and fruits,"Garlic (imported, China)",KG,134.7,2026-07-15,2
+Chittagong,Brahamanbaria,vegetables and fruits,"Onions (imported, China)",KG,64.2,2026-01-15,1
+Chittagong,Brahamanbaria,vegetables and fruits,Papaya (green),KG,35.5,2026-07-15,2
+Chittagong,Brahamanbaria,vegetables and fruits,Snake gourd,KG,56.3,2026-07-15,2
+Chittagong,Chandpur,cereals and tubers,Rice (coarse),KG,47.0,2026-07-15,1
+Chittagong,Chandpur,cereals and tubers,Wheat flour,KG,57.5,2026-08-15,1
+Chittagong,Chandpur,"meat, fish and eggs",Eggs (brown),1 piece,10.4,2026-07-15,1
+Chittagong,Chandpur,miscellaneous food,Sugar,KG,102.5,2026-07-15,1
+Chittagong,Chandpur,oil and fats,"Oil (soybean, fortified)",L,182.8,2026-09-15,2
+Chittagong,Chandpur,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Chittagong,Chandpur,vegetables and fruits,Chili (green),KG,150.6,2026-07-15,1
+Chittagong,Chandpur,vegetables and fruits,"Garlic (imported, China)",KG,120.7,2026-07-15,1
+Chittagong,Chandpur,vegetables and fruits,"Onions (imported, China)",KG,59.0,2026-02-15,1
+Chittagong,Chandpur,vegetables and fruits,Papaya (green),KG,30.1,2026-07-15,1
+Chittagong,Chandpur,vegetables and fruits,Snake gourd,KG,35.3,2026-07-15,1
+Chittagong,Chittagong,cereals and tubers,"Potatoes (Holland, white)",KG,23.3,2026-05-15,1
+Chittagong,Chittagong,cereals and tubers,Rice (Kajla),KG,49.3,2026-05-15,1
+Chittagong,Chittagong,cereals and tubers,Rice (Nurjahan),KG,63.3,2026-05-15,1
+Chittagong,Chittagong,cereals and tubers,Rice (Pyzam),KG,52.0,2025-12-15,1
+Chittagong,Chittagong,cereals and tubers,Rice (coarse),KG,62.5,2026-07-15,1
+Chittagong,Chittagong,cereals and tubers,Wheat flour,KG,57.8,2026-08-15,2
+Chittagong,Chittagong,"meat, fish and eggs",Eggs (brown),1 piece,10.5,2026-07-15,1
+Chittagong,Chittagong,"meat, fish and eggs",Eggs (white),1 piece,13.0,2026-05-15,1
+Chittagong,Chittagong,"meat, fish and eggs","Fish (dry, belt 10-12"")",KG,450.0,2026-05-15,1
+Chittagong,Chittagong,"meat, fish and eggs","Fish (live, pangasius)",KG,195.0,2026-07-15,2
+Chittagong,Chittagong,"meat, fish and eggs","Fish (live, tilapia)",KG,180.0,2026-04-15,1
+Chittagong,Chittagong,"meat, fish and eggs",Meat (beef),KG,900.0,2026-04-15,1
+Chittagong,Chittagong,"meat, fish and eggs","Meat (chicken, broiler)",KG,220.0,2026-05-15,1
+Chittagong,Chittagong,"meat, fish and eggs","Meat (chicken, sonali)",KG,220.0,2026-02-15,1
+Chittagong,Chittagong,milk and dairy,Milk,L,450.0,2026-05-15,1
+Chittagong,Chittagong,milk and dairy,Milk (powder),500 G,470.0,2026-05-15,1
+Chittagong,Chittagong,miscellaneous food,"Chili (whole, dry, Indian Teja)",KG,403.3,2026-05-15,1
+Chittagong,Chittagong,miscellaneous food,Hyacinth (sim),KG,150.0,2026-05-15,1
+Chittagong,Chittagong,miscellaneous food,"Salt (iodized, Molla)",KG,43.3,2026-05-15,1
+Chittagong,Chittagong,miscellaneous food,Sugar,KG,108.6,2026-07-15,2
+Chittagong,Chittagong,miscellaneous food,"Turmeric (powder, Fresh)",KG,263.3,2026-05-15,1
+Chittagong,Chittagong,oil and fats,Oil (mustard),L,225.0,2026-03-15,1
+Chittagong,Chittagong,oil and fats,Oil (palm),L,162.7,2026-07-15,2
+Chittagong,Chittagong,oil and fats,"Oil (soybean, fortified)",L,192.9,2026-07-15,2
+Chittagong,Chittagong,pulses and nuts,"Beans (mung, large grain)",KG,140.0,2026-04-15,1
+Chittagong,Chittagong,pulses and nuts,Chickpeas,KG,93.3,2026-05-15,1
+Chittagong,Chittagong,pulses and nuts,Lentils (masur),KG,90.4,2026-07-15,2
+Chittagong,Chittagong,vegetables and fruits,Apples (royal gala),KG,380.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Bananas (green),1 piece,20.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Bananas (ripe),1 piece,9.2,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Cabbage,KG,40.0,2026-03-15,1
+Chittagong,Chittagong,vegetables and fruits,Carrots,KG,200.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Cauliflower,KG,50.0,2026-03-15,1
+Chittagong,Chittagong,vegetables and fruits,Chili (green),KG,125.6,2026-07-15,2
+Chittagong,Chittagong,vegetables and fruits,"Cucumber (short, khira)",KG,80.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Eggplants,KG,60.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,"Garlic (imported, China)",KG,136.8,2026-07-15,2
+Chittagong,Chittagong,vegetables and fruits,Ginger (imported),KG,170.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Gourd (bitter),KG,100.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Gourd (bottle),KG,37.2,2026-07-15,2
+Chittagong,Chittagong,vegetables and fruits,Lemon (medium size),1 piece,10.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,"Onions (imported, India)",KG,43.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Oranges (malta),KG,345.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Papaya (green),KG,43.2,2026-07-15,2
+Chittagong,Chittagong,vegetables and fruits,Pumpkin,KG,50.0,2026-04-15,1
+Chittagong,Chittagong,vegetables and fruits,Snake gourd,KG,51.4,2026-07-15,1
+Chittagong,Chittagong,vegetables and fruits,Spinach (malabar),KG,20.0,2026-05-15,1
+Chittagong,Chittagong,vegetables and fruits,Tomatoes (red),KG,100.0,2026-05-15,1
+Chittagong,Comilla,cereals and tubers,Rice (coarse),KG,51.0,2026-07-15,3
+Chittagong,Comilla,cereals and tubers,Wheat flour,KG,56.4,2026-08-15,3
+Chittagong,Comilla,"meat, fish and eggs",Eggs (brown),1 piece,10.8,2026-07-15,3
+Chittagong,Comilla,miscellaneous food,Sugar,KG,102.7,2026-07-15,3
+Chittagong,Comilla,oil and fats,Oil (palm),L,171.2,2026-07-15,1
+Chittagong,Comilla,oil and fats,"Oil (soybean, fortified)",L,192.1,2026-09-15,3
+Chittagong,Comilla,pulses and nuts,Lentils (masur),KG,94.1,2026-07-15,3
+Chittagong,Comilla,vegetables and fruits,Bananas (ripe),1 piece,8.9,2026-07-15,1
+Chittagong,Comilla,vegetables and fruits,Chili (green),KG,150.0,2026-07-15,3
+Chittagong,Comilla,vegetables and fruits,"Garlic (imported, China)",KG,133.6,2026-07-15,3
+Chittagong,Comilla,vegetables and fruits,Gourd (bottle),KG,38.6,2026-07-15,1
+Chittagong,Comilla,vegetables and fruits,"Onions (imported, China)",KG,52.5,2026-03-15,1
+Chittagong,Comilla,vegetables and fruits,Papaya (green),KG,33.6,2026-07-15,3
+Chittagong,Comilla,vegetables and fruits,Snake gourd,KG,52.0,2026-07-15,2
+Chittagong,Comilla,vegetables and fruits,Spinach (malabar),KG,32.5,2026-02-15,1
+Chittagong,Comilla,vegetables and fruits,Spinach (red),KG,22.5,2026-07-15,3
+Chittagong,Cox'S Bazar,cereals and tubers,"Potatoes (Holland, white)",KG,22.0,2026-05-15,3
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (BRRI-28),KG,64.0,2026-05-15,3
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (BRRI-29),KG,55.0,2026-05-15,3
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (BRRI-49),KG,45.0,2026-05-15,3
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (Gazi),KG,43.0,2026-05-15,3
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (Kajla),KG,54.6,2026-05-15,2
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (Nurjahan),KG,64.4,2026-05-15,2
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (Pyzam),KG,52.0,2025-10-15,1
+Chittagong,Cox'S Bazar,cereals and tubers,Rice (coarse),KG,47.5,2026-07-15,1
+Chittagong,Cox'S Bazar,cereals and tubers,Wheat flour,KG,55.0,2026-08-15,3
+Chittagong,Cox'S Bazar,"meat, fish and eggs",Eggs (brown),1 piece,11.0,2026-07-15,1
+Chittagong,Cox'S Bazar,"meat, fish and eggs",Eggs (white),1 piece,11.0,2026-05-15,3
+Chittagong,Cox'S Bazar,"meat, fish and eggs","Fish (dry, belt 10-12"")",KG,500.0,2026-05-15,3
+Chittagong,Cox'S Bazar,"meat, fish and eggs","Fish (live, pangasius)",KG,170.0,2026-05-15,3
+Chittagong,Cox'S Bazar,"meat, fish and eggs","Fish (live, tilapia)",KG,230.0,2026-05-15,3
+Chittagong,Cox'S Bazar,"meat, fish and eggs",Meat (beef),KG,750.0,2026-05-15,3
+Chittagong,Cox'S Bazar,"meat, fish and eggs","Meat (chicken, broiler)",KG,180.0,2026-05-15,3
+Chittagong,Cox'S Bazar,"meat, fish and eggs","Meat (chicken, sonali)",KG,330.0,2026-05-15,3
+Chittagong,Cox'S Bazar,milk and dairy,Milk,L,120.0,2026-05-15,3
+Chittagong,Cox'S Bazar,milk and dairy,Milk (powder),500 G,455.0,2026-05-15,3
+Chittagong,Cox'S Bazar,miscellaneous food,"Chili (whole, dry, Indian Teja)",KG,400.0,2026-05-15,3
+Chittagong,Cox'S Bazar,miscellaneous food,Hyacinth (sim),KG,120.0,2026-05-15,3
+Chittagong,Cox'S Bazar,miscellaneous food,"Salt (iodized, Molla)",KG,40.0,2026-05-15,3
+Chittagong,Cox'S Bazar,miscellaneous food,Sugar,KG,104.5,2026-07-15,3
+Chittagong,Cox'S Bazar,miscellaneous food,"Turmeric (powder, Fresh)",KG,235.0,2026-05-15,3
+Chittagong,Cox'S Bazar,oil and fats,Oil (mustard),L,230.0,2026-05-15,3
+Chittagong,Cox'S Bazar,oil and fats,Oil (palm),L,168.8,2026-09-15,4
+Chittagong,Cox'S Bazar,oil and fats,"Oil (soybean, fortified)",L,192.4,2026-09-15,4
+Chittagong,Cox'S Bazar,pulses and nuts,"Beans (mung, large grain)",KG,117.5,2026-05-15,3
+Chittagong,Cox'S Bazar,pulses and nuts,Chickpeas,KG,90.0,2026-05-15,3
+Chittagong,Cox'S Bazar,pulses and nuts,Lentils (masur),KG,90.0,2026-07-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Apples (royal gala),KG,300.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Bananas (green),1 piece,11.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Bananas (ripe),1 piece,10.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Cabbage,KG,50.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Carrots,KG,75.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Cauliflower,KG,53.2,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Chili (green),KG,80.0,2026-07-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,"Cucumber (short, khira)",KG,60.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Eggplants,KG,65.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,"Garlic (imported, China)",KG,140.0,2026-07-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Ginger (imported),KG,160.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Gourd (bitter),KG,70.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Gourd (bottle),KG,25.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Lemon (medium size),1 piece,4.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,"Onions (imported, China)",KG,73.2,2026-02-15,1
+Chittagong,Cox'S Bazar,vegetables and fruits,"Onions (imported, India)",KG,40.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Oranges (malta),KG,265.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Papaya (green),KG,45.0,2026-07-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Pumpkin,KG,45.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Snake gourd,KG,55.6,2026-07-15,1
+Chittagong,Cox'S Bazar,vegetables and fruits,Spinach (malabar),KG,10.0,2026-05-15,3
+Chittagong,Cox'S Bazar,vegetables and fruits,Tomatoes (red),KG,70.0,2026-05-15,3
+Chittagong,Feni,cereals and tubers,Wheat flour,KG,60.4,2026-08-15,2
+Chittagong,Feni,"meat, fish and eggs",Eggs (brown),1 piece,11.0,2026-07-15,2
+Chittagong,Feni,"meat, fish and eggs","Fish (live, pangasius)",KG,185.0,2026-07-15,1
+Chittagong,Feni,miscellaneous food,Sugar,KG,105.0,2026-07-15,2
+Chittagong,Feni,oil and fats,Oil (palm),L,165.5,2026-07-15,1
+Chittagong,Feni,oil and fats,"Oil (soybean, fortified)",L,189.7,2026-07-15,1
+Chittagong,Feni,pulses and nuts,Lentils (masur),KG,91.1,2026-07-15,2
+Chittagong,Feni,vegetables and fruits,Chili (green),KG,168.2,2026-07-15,1
+Chittagong,Feni,vegetables and fruits,"Garlic (imported, China)",KG,132.1,2026-07-15,2
+Chittagong,Feni,vegetables and fruits,"Onions (imported, China)",KG,87.2,2026-02-15,1
+Chittagong,Feni,vegetables and fruits,Papaya (green),KG,34.4,2026-07-15,1
+Chittagong,Feni,vegetables and fruits,Snake gourd,KG,52.8,2026-07-15,2
+Chittagong,Khagrachhari,cereals and tubers,"Potatoes (Holland, white)",KG,19.0,2026-02-15,1
+Chittagong,Khagrachhari,cereals and tubers,Wheat flour,KG,54.5,2026-08-15,1
+Chittagong,Khagrachhari,"meat, fish and eggs",Eggs (brown),1 piece,11.0,2026-07-15,1
+Chittagong,Khagrachhari,miscellaneous food,Sugar,KG,104.5,2026-07-15,1
+Chittagong,Khagrachhari,oil and fats,Oil (palm),L,169.0,2026-07-15,1
+Chittagong,Khagrachhari,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Chittagong,Khagrachhari,vegetables and fruits,Chili (green),KG,143.2,2026-07-15,1
+Chittagong,Khagrachhari,vegetables and fruits,"Garlic (imported, China)",KG,135.7,2026-07-15,1
+Chittagong,Khagrachhari,vegetables and fruits,"Onions (imported, China)",KG,77.5,2026-02-15,1
+Chittagong,Khagrachhari,vegetables and fruits,Papaya (green),KG,27.5,2026-07-15,1
+Chittagong,Khagrachhari,vegetables and fruits,Snake gourd,KG,68.5,2026-07-15,1
+Chittagong,Khagrachhari,vegetables and fruits,Spinach (malabar),KG,32.5,2026-07-15,1
+Chittagong,Khagrachhari,vegetables and fruits,Spinach (red),KG,37.5,2026-07-15,1
+Chittagong,Lakshmipur,cereals and tubers,Wheat flour,KG,58.0,2026-08-15,2
+Chittagong,Lakshmipur,"meat, fish and eggs",Eggs (brown),1 piece,11.1,2026-07-15,2
+Chittagong,Lakshmipur,"meat, fish and eggs","Fish (live, pangasius)",KG,190.0,2026-07-15,2
+Chittagong,Lakshmipur,"meat, fish and eggs","Meat (chicken, broiler)",KG,165.5,2026-07-15,1
+Chittagong,Lakshmipur,miscellaneous food,Sugar,KG,109.0,2026-07-15,2
+Chittagong,Lakshmipur,oil and fats,Oil (palm),L,182.2,2026-07-15,2
+Chittagong,Lakshmipur,oil and fats,"Oil (soybean, fortified)",L,207.5,2026-07-15,2
+Chittagong,Lakshmipur,pulses and nuts,Lentils (masur),KG,95.7,2026-07-15,2
+Chittagong,Lakshmipur,vegetables and fruits,Bananas (ripe),1 piece,12.5,2026-07-15,2
+Chittagong,Lakshmipur,vegetables and fruits,Chili (green),KG,165.6,2026-07-15,2
+Chittagong,Lakshmipur,vegetables and fruits,"Garlic (imported, China)",KG,124.9,2026-07-15,2
+Chittagong,Lakshmipur,vegetables and fruits,Papaya (green),KG,45.6,2026-07-15,2
+Chittagong,Lakshmipur,vegetables and fruits,Snake gourd,KG,42.4,2026-07-15,2
+Chittagong,Noakhali,cereals and tubers,Rice (coarse),KG,49.5,2026-07-15,2
+Chittagong,Noakhali,cereals and tubers,Wheat flour,KG,118.0,2026-08-15,2
+Chittagong,Noakhali,"meat, fish and eggs",Eggs (brown),1 piece,11.5,2026-07-15,2
+Chittagong,Noakhali,"meat, fish and eggs","Fish (live, pangasius)",KG,190.0,2026-07-15,2
+Chittagong,Noakhali,miscellaneous food,Sugar,KG,98.8,2026-07-15,2
+Chittagong,Noakhali,oil and fats,Oil (palm),L,168.8,2026-07-15,2
+Chittagong,Noakhali,oil and fats,"Oil (soybean, fortified)",L,181.2,2026-07-15,2
+Chittagong,Noakhali,pulses and nuts,Lentils (masur),KG,125.0,2026-07-15,1
+Chittagong,Noakhali,vegetables and fruits,Chili (green),KG,156.6,2026-07-15,2
+Chittagong,Noakhali,vegetables and fruits,"Garlic (imported, China)",KG,133.3,2026-07-15,2
+Chittagong,Noakhali,vegetables and fruits,Papaya (green),KG,34.0,2026-07-15,2
+Chittagong,Noakhali,vegetables and fruits,Snake gourd,KG,43.2,2026-07-15,1
+Chittagong,Rangamati,cereals and tubers,"Potatoes (Holland, white)",KG,17.0,2026-03-15,1
+Chittagong,Rangamati,cereals and tubers,Rice (coarse),KG,52.5,2026-07-15,1
+Chittagong,Rangamati,cereals and tubers,Wheat flour,KG,54.0,2026-08-15,2
+Chittagong,Rangamati,"meat, fish and eggs",Eggs (brown),1 piece,10.7,2026-07-15,2
+Chittagong,Rangamati,"meat, fish and eggs","Fish (live, pangasius)",KG,230.0,2026-07-15,1
+Chittagong,Rangamati,miscellaneous food,Sugar,KG,105.0,2026-07-15,2
+Chittagong,Rangamati,oil and fats,Oil (palm),L,173.1,2026-07-15,1
+Chittagong,Rangamati,oil and fats,"Oil (soybean, fortified)",L,186.0,2026-07-15,1
+Chittagong,Rangamati,pulses and nuts,Lentils (masur),KG,101.8,2026-07-15,2
+Chittagong,Rangamati,vegetables and fruits,Bananas (ripe),1 piece,9.4,2026-07-15,1
+Chittagong,Rangamati,vegetables and fruits,Chili (green),KG,144.8,2026-07-15,2
+Chittagong,Rangamati,vegetables and fruits,"Garlic (imported, China)",KG,138.3,2026-07-15,2
+Chittagong,Rangamati,vegetables and fruits,"Onions (imported, China)",KG,61.2,2026-02-15,1
+Chittagong,Rangamati,vegetables and fruits,Papaya (green),KG,41.9,2026-07-15,2
+Chittagong,Rangamati,vegetables and fruits,Snake gourd,KG,53.6,2026-07-15,2
+Chittagong,Rangamati,vegetables and fruits,Spinach (malabar),KG,34.8,2026-07-15,1
+Chittagong,Rangamati,vegetables and fruits,Spinach (red),KG,30.5,2026-07-15,1
+Dhaka,Dhaka,cereals and tubers,Wheat flour,KG,60.0,2026-08-15,3
+Dhaka,Dhaka,"meat, fish and eggs",Eggs (brown),1 piece,11.1,2026-07-15,1
+Dhaka,Dhaka,"meat, fish and eggs","Fish (live, pangasius)",KG,235.0,2026-07-15,2
+Dhaka,Dhaka,milk and dairy,"Milk (cow, pasteurized)",L,100.0,2026-07-15,1
+Dhaka,Dhaka,miscellaneous food,Sugar,KG,105.1,2026-07-15,3
+Dhaka,Dhaka,oil and fats,Oil (palm),L,163.5,2026-07-15,3
+Dhaka,Dhaka,oil and fats,"Oil (soybean, fortified)",L,187.0,2026-09-15,5
+Dhaka,Dhaka,pulses and nuts,Lentils (masur),KG,95.0,2026-07-15,3
+Dhaka,Dhaka,vegetables and fruits,Bananas (ripe),1 piece,10.6,2026-07-15,2
+Dhaka,Dhaka,vegetables and fruits,Chili (green),KG,184.1,2026-07-15,3
+Dhaka,Dhaka,vegetables and fruits,"Garlic (imported, China)",KG,147.6,2026-07-15,3
+Dhaka,Dhaka,vegetables and fruits,Gourd (bottle),KG,45.9,2025-10-15,1
+Dhaka,Dhaka,vegetables and fruits,"Onions (imported, China)",KG,67.0,2026-01-15,1
+Dhaka,Dhaka,vegetables and fruits,Papaya (green),KG,35.0,2026-07-15,3
+Dhaka,Dhaka,vegetables and fruits,Snake gourd,KG,56.7,2026-07-15,3
+Dhaka,Dhaka,vegetables and fruits,Spinach (malabar),KG,42.5,2025-10-15,1
+Dhaka,Faridpur,cereals and tubers,Rice (coarse),KG,53.0,2026-07-15,1
+Dhaka,Faridpur,cereals and tubers,Wheat flour,KG,55.6,2026-08-15,1
+Dhaka,Faridpur,"meat, fish and eggs",Eggs (brown),1 piece,11.0,2026-07-15,1
+Dhaka,Faridpur,"meat, fish and eggs","Meat (chicken, broiler)",KG,181.4,2026-07-15,1
+Dhaka,Faridpur,miscellaneous food,Sugar,KG,104.5,2026-07-15,1
+Dhaka,Faridpur,oil and fats,Oil (palm),L,169.0,2026-07-15,1
+Dhaka,Faridpur,oil and fats,"Oil (soybean, fortified)",L,186.0,2026-07-15,1
+Dhaka,Faridpur,vegetables and fruits,Chili (green),KG,158.6,2026-07-15,1
+Dhaka,Faridpur,vegetables and fruits,Papaya (green),KG,44.3,2026-07-15,1
+Dhaka,Faridpur,vegetables and fruits,Snake gourd,KG,49.8,2026-07-15,1
+Dhaka,Faridpur,vegetables and fruits,Spinach (malabar),KG,28.4,2026-07-15,1
+Dhaka,Faridpur,vegetables and fruits,Spinach (red),KG,30.7,2026-07-15,1
+Dhaka,Gazipur,cereals and tubers,Rice (coarse),KG,50.4,2026-07-15,1
+Dhaka,Gazipur,cereals and tubers,Wheat flour,KG,59.6,2026-08-15,1
+Dhaka,Gazipur,"meat, fish and eggs",Eggs (brown),1 piece,11.0,2026-07-15,1
+Dhaka,Gazipur,miscellaneous food,Sugar,KG,107.5,2026-07-15,1
+Dhaka,Gazipur,oil and fats,Oil (palm),L,165.5,2026-07-15,1
+Dhaka,Gazipur,oil and fats,"Oil (soybean, fortified)",L,191.0,2026-07-15,1
+Dhaka,Gazipur,pulses and nuts,Lentils (masur),KG,102.5,2025-10-15,1
+Dhaka,Gazipur,vegetables and fruits,Bananas (ripe),1 piece,6.3,2026-07-15,1
+Dhaka,Gazipur,vegetables and fruits,Chili (green),KG,175.2,2026-07-15,1
+Dhaka,Gazipur,vegetables and fruits,"Garlic (imported, China)",KG,144.8,2026-07-15,1
+Dhaka,Gazipur,vegetables and fruits,"Onions (imported, China)",KG,68.9,2026-01-15,1
+Dhaka,Gazipur,vegetables and fruits,Papaya (green),KG,32.5,2026-07-15,1
+Dhaka,Gazipur,vegetables and fruits,Snake gourd,KG,56.1,2026-07-15,1
+Dhaka,Gazipur,vegetables and fruits,Spinach (malabar),KG,32.5,2026-07-15,1
+Dhaka,Gazipur,vegetables and fruits,Spinach (red),KG,32.5,2026-07-15,1
+Dhaka,Gopalganj,cereals and tubers,Rice (coarse),KG,50.0,2026-07-15,1
+Dhaka,Gopalganj,cereals and tubers,Wheat flour,KG,57.5,2026-08-15,1
+Dhaka,Gopalganj,"meat, fish and eggs",Eggs (brown),1 piece,11.3,2026-07-15,1
+Dhaka,Gopalganj,"meat, fish and eggs","Meat (chicken, broiler)",KG,169.4,2026-07-15,1
+Dhaka,Gopalganj,miscellaneous food,Sugar,KG,107.5,2026-07-15,1
+Dhaka,Gopalganj,oil and fats,Oil (palm),L,177.0,2026-09-15,2
+Dhaka,Gopalganj,oil and fats,"Oil (soybean, fortified)",L,190.6,2026-09-15,2
+Dhaka,Gopalganj,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Dhaka,Gopalganj,vegetables and fruits,Chili (green),KG,148.0,2026-07-15,1
+Dhaka,Gopalganj,vegetables and fruits,"Garlic (imported, China)",KG,148.6,2026-07-15,1
+Dhaka,Gopalganj,vegetables and fruits,Gourd (bottle),KG,31.8,2026-07-15,1
+Dhaka,Gopalganj,vegetables and fruits,Papaya (green),KG,31.6,2026-07-15,1
+Dhaka,Gopalganj,vegetables and fruits,Snake gourd,KG,51.6,2026-07-15,1
+Dhaka,Gopalganj,vegetables and fruits,Spinach (malabar),KG,37.5,2026-07-15,1
+Dhaka,Gopalganj,vegetables and fruits,Spinach (red),KG,50.9,2026-07-15,1
+Dhaka,Kishoreganj,cereals and tubers,Rice (coarse),KG,47.4,2026-07-15,1
+Dhaka,Kishoreganj,cereals and tubers,Wheat flour,KG,57.5,2026-08-15,1
+Dhaka,Kishoreganj,"meat, fish and eggs","Meat (chicken, broiler)",KG,162.5,2026-07-15,1
+Dhaka,Kishoreganj,miscellaneous food,Sugar,KG,107.5,2026-07-15,2
+Dhaka,Kishoreganj,oil and fats,Oil (palm),L,164.7,2026-07-15,2
+Dhaka,Kishoreganj,oil and fats,"Oil (soybean, fortified)",L,185.5,2026-07-15,2
+Dhaka,Kishoreganj,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,2
+Dhaka,Kishoreganj,vegetables and fruits,Bananas (ripe),1 piece,5.6,2026-07-15,1
+Dhaka,Kishoreganj,vegetables and fruits,Chili (green),KG,132.4,2026-07-15,2
+Dhaka,Kishoreganj,vegetables and fruits,"Garlic (imported, China)",KG,173.8,2026-07-15,2
+Dhaka,Kishoreganj,vegetables and fruits,"Onions (imported, China)",KG,59.4,2026-01-15,1
+Dhaka,Kishoreganj,vegetables and fruits,Papaya (green),KG,32.9,2026-07-15,2
+Dhaka,Kishoreganj,vegetables and fruits,Snake gourd,KG,56.4,2025-10-15,1
+Dhaka,Kishoreganj,vegetables and fruits,Spinach (malabar),KG,27.5,2025-10-15,1
+Dhaka,Madaripur,cereals and tubers,Rice (coarse),KG,50.5,2026-07-15,1
+Dhaka,Madaripur,cereals and tubers,Wheat flour,KG,57.0,2026-08-15,1
+Dhaka,Madaripur,"meat, fish and eggs",Eggs (brown),1 piece,11.2,2026-07-15,1
+Dhaka,Madaripur,miscellaneous food,Sugar,KG,109.0,2026-07-15,1
+Dhaka,Madaripur,oil and fats,"Oil (soybean, fortified)",L,189.0,2026-07-15,1
+Dhaka,Madaripur,pulses and nuts,Lentils (masur),KG,92.5,2026-07-15,1
+Dhaka,Madaripur,vegetables and fruits,Chili (green),KG,163.1,2026-07-15,1
+Dhaka,Madaripur,vegetables and fruits,Papaya (green),KG,33.0,2026-07-15,1
+Dhaka,Madaripur,vegetables and fruits,Snake gourd,KG,49.1,2026-07-15,1
+Dhaka,Madaripur,vegetables and fruits,Spinach (malabar),KG,28.2,2026-07-15,1
+Dhaka,Madaripur,vegetables and fruits,Spinach (red),KG,38.5,2026-07-15,1
+Dhaka,Manikganj,cereals and tubers,"Potatoes (Holland, white)",KG,25.3,2025-12-15,1
+Dhaka,Manikganj,cereals and tubers,Rice (coarse),KG,47.0,2026-07-15,3
+Dhaka,Manikganj,cereals and tubers,Wheat flour,KG,56.5,2026-08-15,3
+Dhaka,Manikganj,"meat, fish and eggs",Eggs (brown),1 piece,9.9,2026-07-15,3
+Dhaka,Manikganj,miscellaneous food,Sugar,KG,104.5,2026-07-15,3
+Dhaka,Manikganj,oil and fats,"Oil (soybean, fortified)",L,185.5,2026-07-15,3
+Dhaka,Manikganj,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,3
+Dhaka,Manikganj,vegetables and fruits,Chili (green),KG,179.4,2026-07-15,3
+Dhaka,Manikganj,vegetables and fruits,"Garlic (imported, China)",KG,145.0,2026-07-15,3
+Dhaka,Manikganj,vegetables and fruits,Papaya (green),KG,27.5,2026-07-15,3
+Dhaka,Manikganj,vegetables and fruits,Snake gourd,KG,45.0,2026-07-15,3
+Dhaka,Manikganj,vegetables and fruits,Spinach (malabar),KG,34.4,2026-07-15,2
+Dhaka,Manikganj,vegetables and fruits,Spinach (red),KG,24.4,2026-07-15,2
+Dhaka,Munshiganj,cereals and tubers,Wheat flour,KG,54.6,2026-08-15,1
+Dhaka,Munshiganj,"meat, fish and eggs",Eggs (brown),1 piece,11.5,2026-07-15,1
+Dhaka,Munshiganj,"meat, fish and eggs","Fish (live, pangasius)",KG,230.0,2026-07-15,1
+Dhaka,Munshiganj,"meat, fish and eggs","Meat (chicken, broiler)",KG,165.6,2026-07-15,1
+Dhaka,Munshiganj,miscellaneous food,Sugar,KG,101.4,2026-07-15,1
+Dhaka,Munshiganj,oil and fats,"Oil (soybean, fortified)",L,193.2,2026-07-15,1
+Dhaka,Munshiganj,pulses and nuts,Lentils (masur),KG,92.5,2026-07-15,1
+Dhaka,Munshiganj,vegetables and fruits,Chili (green),KG,152.4,2026-07-15,1
+Dhaka,Munshiganj,vegetables and fruits,"Garlic (imported, China)",KG,147.5,2026-07-15,1
+Dhaka,Munshiganj,vegetables and fruits,Papaya (green),KG,37.7,2026-07-15,1
+Dhaka,Munshiganj,vegetables and fruits,Snake gourd,KG,53.3,2026-07-15,1
+Dhaka,Munshiganj,vegetables and fruits,Spinach (malabar),KG,39.4,2026-07-15,1
+Dhaka,Munshiganj,vegetables and fruits,Spinach (red),KG,27.1,2026-07-15,1
+Dhaka,Narayanganj,cereals and tubers,Rice (coarse),KG,49.0,2026-07-15,1
+Dhaka,Narayanganj,oil and fats,"Oil (soybean, fortified)",L,205.0,2026-07-15,1
+Dhaka,Narayanganj,pulses and nuts,Lentils (masur),KG,92.5,2026-07-15,1
+Dhaka,Narayanganj,vegetables and fruits,Chili (green),KG,125.0,2026-07-15,1
+Dhaka,Narayanganj,vegetables and fruits,"Garlic (imported, China)",KG,148.8,2026-07-15,1
+Dhaka,Narayanganj,vegetables and fruits,Papaya (green),KG,45.0,2026-07-15,1
+Dhaka,Narayanganj,vegetables and fruits,Snake gourd,KG,62.5,2026-07-15,1
+Dhaka,Narayanganj,vegetables and fruits,Spinach (red),KG,35.0,2026-07-15,1
+Dhaka,Narsingdi,cereals and tubers,"Potatoes (Holland, white)",KG,19.0,2026-02-15,1
+Dhaka,Narsingdi,cereals and tubers,Rice (coarse),KG,57.9,2026-07-15,1
+Dhaka,Narsingdi,cereals and tubers,Wheat flour,KG,54.5,2026-08-15,1
+Dhaka,Narsingdi,"meat, fish and eggs",Eggs (brown),1 piece,10.4,2026-07-15,1
+Dhaka,Narsingdi,"meat, fish and eggs","Fish (live, pangasius)",KG,205.5,2026-07-15,1
+Dhaka,Narsingdi,miscellaneous food,Sugar,KG,107.5,2026-07-15,1
+Dhaka,Narsingdi,oil and fats,Oil (palm),L,166.7,2026-07-15,1
+Dhaka,Narsingdi,oil and fats,"Oil (soybean, fortified)",L,189.5,2026-07-15,1
+Dhaka,Narsingdi,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Dhaka,Narsingdi,vegetables and fruits,Chili (green),KG,166.4,2026-07-15,1
+Dhaka,Narsingdi,vegetables and fruits,"Garlic (imported, China)",KG,129.3,2026-07-15,1
+Dhaka,Narsingdi,vegetables and fruits,"Onions (imported, China)",KG,59.3,2026-01-15,1
+Dhaka,Narsingdi,vegetables and fruits,Papaya (green),KG,31.1,2026-07-15,1
+Dhaka,Narsingdi,vegetables and fruits,Snake gourd,KG,59.0,2026-07-15,1
+Dhaka,Narsingdi,vegetables and fruits,Spinach (malabar),KG,37.5,2026-07-15,1
+Dhaka,Narsingdi,vegetables and fruits,Spinach (red),KG,34.1,2026-07-15,1
+Dhaka,Rajbari,cereals and tubers,Rice (coarse),KG,49.0,2026-07-15,1
+Dhaka,Rajbari,cereals and tubers,Wheat flour,KG,53.5,2026-08-15,1
+Dhaka,Rajbari,"meat, fish and eggs",Eggs (brown),1 piece,10.1,2026-07-15,1
+Dhaka,Rajbari,"meat, fish and eggs","Meat (chicken, broiler)",KG,177.6,2026-07-15,1
+Dhaka,Rajbari,miscellaneous food,Sugar,KG,104.0,2026-07-15,1
+Dhaka,Rajbari,oil and fats,"Oil (soybean, fortified)",L,183.9,2026-07-15,1
+Dhaka,Rajbari,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Dhaka,Rajbari,vegetables and fruits,Chili (green),KG,123.5,2026-07-15,1
+Dhaka,Rajbari,vegetables and fruits,Papaya (green),KG,28.9,2026-07-15,1
+Dhaka,Shariatpur,cereals and tubers,Rice (coarse),KG,53.0,2026-07-15,1
+Dhaka,Shariatpur,"meat, fish and eggs",Eggs (brown),1 piece,11.3,2026-07-15,1
+Dhaka,Shariatpur,"meat, fish and eggs","Fish (live, pangasius)",KG,225.0,2026-07-15,1
+Dhaka,Shariatpur,"meat, fish and eggs","Meat (chicken, broiler)",KG,175.5,2026-07-15,1
+Dhaka,Shariatpur,miscellaneous food,Sugar,KG,106.4,2026-07-15,1
+Dhaka,Shariatpur,oil and fats,"Oil (soybean, fortified)",L,190.1,2026-07-15,1
+Dhaka,Shariatpur,vegetables and fruits,Chili (green),KG,156.1,2026-07-15,1
+Dhaka,Shariatpur,vegetables and fruits,"Onions (imported, China)",KG,112.5,2025-12-15,1
+Dhaka,Shariatpur,vegetables and fruits,Papaya (green),KG,28.0,2026-07-15,1
+Dhaka,Shariatpur,vegetables and fruits,Snake gourd,KG,45.9,2026-07-15,1
+Dhaka,Shariatpur,vegetables and fruits,Spinach (malabar),KG,35.5,2026-07-15,1
+Dhaka,Shariatpur,vegetables and fruits,Spinach (red),KG,35.0,2026-07-15,1
+Dhaka,Tangail,cereals and tubers,"Potatoes (Holland, white)",KG,27.2,2025-12-15,1
+Dhaka,Tangail,cereals and tubers,Wheat flour,KG,55.9,2026-08-15,1
+Dhaka,Tangail,"meat, fish and eggs",Eggs (brown),1 piece,10.3,2026-07-15,3
+Dhaka,Tangail,"meat, fish and eggs","Meat (chicken, broiler)",KG,171.6,2026-07-15,2
+Dhaka,Tangail,miscellaneous food,Sugar,KG,102.5,2026-07-15,1
+Dhaka,Tangail,oil and fats,Oil (palm),L,182.5,2026-07-15,1
+Dhaka,Tangail,oil and fats,"Oil (soybean, fortified)",L,195.8,2026-07-15,2
+Dhaka,Tangail,pulses and nuts,Lentils (masur),KG,108.8,2026-07-15,2
+Dhaka,Tangail,vegetables and fruits,Bananas (ripe),1 piece,6.3,2026-07-15,1
+Dhaka,Tangail,vegetables and fruits,Chili (green),KG,149.6,2026-07-15,3
+Dhaka,Tangail,vegetables and fruits,"Garlic (imported, China)",KG,146.4,2026-07-15,1
+Dhaka,Tangail,vegetables and fruits,Papaya (green),KG,33.0,2026-07-15,2
+Dhaka,Tangail,vegetables and fruits,Snake gourd,KG,45.4,2026-07-15,2
+Dhaka,Tangail,vegetables and fruits,Spinach (malabar),KG,25.0,2026-07-15,2
+Dhaka,Tangail,vegetables and fruits,Spinach (red),KG,23.8,2026-07-15,2
+Khulna,Bagerhat,cereals and tubers,Wheat flour,KG,54.0,2026-08-15,1
+Khulna,Bagerhat,"meat, fish and eggs",Eggs (brown),1 piece,9.7,2026-07-15,1
+Khulna,Bagerhat,miscellaneous food,Sugar,KG,103.9,2026-07-15,1
+Khulna,Bagerhat,oil and fats,Oil (palm),L,173.0,2026-07-15,1
+Khulna,Bagerhat,oil and fats,"Oil (soybean, fortified)",L,188.5,2026-07-15,1
+Khulna,Bagerhat,pulses and nuts,Lentils (masur),KG,106.0,2026-07-15,1
+Khulna,Bagerhat,vegetables and fruits,Chili (green),KG,164.3,2026-07-15,1
+Khulna,Bagerhat,vegetables and fruits,"Garlic (imported, China)",KG,145.5,2026-07-15,1
+Khulna,Bagerhat,vegetables and fruits,"Onions (imported, China)",KG,85.6,2025-12-15,1
+Khulna,Bagerhat,vegetables and fruits,Papaya (green),KG,32.7,2026-07-15,1
+Khulna,Bagerhat,vegetables and fruits,Snake gourd,KG,46.9,2026-07-15,1
+Khulna,Chuadanga,"meat, fish and eggs",Eggs (brown),1 piece,10.6,2026-07-15,1
+Khulna,Chuadanga,miscellaneous food,Sugar,KG,106.5,2026-07-15,1
+Khulna,Chuadanga,oil and fats,Oil (palm),L,169.4,2026-09-15,2
+Khulna,Chuadanga,oil and fats,"Oil (soybean, fortified)",L,183.4,2026-09-15,2
+Khulna,Chuadanga,vegetables and fruits,Chili (green),KG,141.7,2026-07-15,1
+Khulna,Chuadanga,vegetables and fruits,Papaya (green),KG,24.2,2026-07-15,1
+Khulna,Chuadanga,vegetables and fruits,Snake gourd,KG,30.1,2026-07-15,1
+Khulna,Chuadanga,vegetables and fruits,Spinach (malabar),KG,18.0,2026-07-15,1
+Khulna,Chuadanga,vegetables and fruits,Spinach (red),KG,20.6,2026-05-15,1
+Khulna,Jessore,cereals and tubers,Rice (coarse),KG,50.0,2026-07-15,1
+Khulna,Jessore,cereals and tubers,Wheat flour,KG,52.8,2026-08-15,1
+Khulna,Jessore,"meat, fish and eggs",Eggs (brown),1 piece,11.0,2026-07-15,1
+Khulna,Jessore,oil and fats,Oil (palm),L,165.0,2026-09-15,3
+Khulna,Jessore,oil and fats,"Oil (soybean, fortified)",L,184.1,2026-09-15,3
+Khulna,Jessore,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Khulna,Jessore,vegetables and fruits,Chili (green),KG,136.7,2026-07-15,1
+Khulna,Jessore,vegetables and fruits,"Garlic (imported, China)",KG,146.9,2026-07-15,1
+Khulna,Jessore,vegetables and fruits,Papaya (green),KG,31.3,2026-07-15,1
+Khulna,Jessore,vegetables and fruits,Snake gourd,KG,44.2,2026-07-15,1
+Khulna,Jessore,vegetables and fruits,Spinach (malabar),KG,26.5,2026-07-15,1
+Khulna,Jessore,vegetables and fruits,Spinach (red),KG,29.6,2026-07-15,1
+Khulna,Jhenaidah,cereals and tubers,Rice (coarse),KG,43.8,2026-07-15,2
+Khulna,Jhenaidah,"meat, fish and eggs",Eggs (brown),1 piece,10.9,2026-07-15,2
+Khulna,Jhenaidah,"meat, fish and eggs","Fish (live, pangasius)",KG,228.4,2026-07-15,2
+Khulna,Jhenaidah,miscellaneous food,Sugar,KG,105.5,2026-07-15,2
+Khulna,Jhenaidah,oil and fats,Oil (palm),L,165.0,2026-07-15,2
+Khulna,Jhenaidah,oil and fats,"Oil (soybean, fortified)",L,187.8,2026-07-15,2
+Khulna,Jhenaidah,pulses and nuts,Lentils (masur),KG,100.9,2026-07-15,2
+Khulna,Jhenaidah,vegetables and fruits,Chili (green),KG,143.6,2026-07-15,1
+Khulna,Jhenaidah,vegetables and fruits,Papaya (green),KG,33.2,2026-07-15,2
+Khulna,Jhenaidah,vegetables and fruits,Snake gourd,KG,34.7,2026-07-15,1
+Khulna,Jhenaidah,vegetables and fruits,Spinach (malabar),KG,21.8,2026-07-15,2
+Khulna,Jhenaidah,vegetables and fruits,Spinach (red),KG,31.5,2026-07-15,2
+Khulna,Khulna,cereals and tubers,Rice (coarse),KG,50.3,2026-07-15,1
+Khulna,Khulna,cereals and tubers,Wheat flour,KG,57.4,2026-08-15,2
+Khulna,Khulna,"meat, fish and eggs",Eggs (brown),1 piece,11.4,2026-07-15,2
+Khulna,Khulna,"meat, fish and eggs","Meat (chicken, broiler)",KG,183.2,2026-07-15,1
+Khulna,Khulna,miscellaneous food,Sugar,KG,106.6,2026-07-15,2
+Khulna,Khulna,oil and fats,Oil (palm),L,167.6,2026-07-15,2
+Khulna,Khulna,oil and fats,"Oil (soybean, fortified)",L,186.3,2026-07-15,2
+Khulna,Khulna,pulses and nuts,Lentils (masur),KG,92.5,2026-07-15,1
+Khulna,Khulna,vegetables and fruits,Chili (green),KG,155.2,2026-07-15,2
+Khulna,Khulna,vegetables and fruits,"Garlic (imported, China)",KG,160.0,2026-07-15,1
+Khulna,Khulna,vegetables and fruits,Gourd (bottle),KG,39.8,2026-07-15,1
+Khulna,Khulna,vegetables and fruits,Papaya (green),KG,38.6,2026-07-15,2
+Khulna,Khulna,vegetables and fruits,Snake gourd,KG,53.8,2026-07-15,1
+Khulna,Khulna,vegetables and fruits,Spinach (malabar),KG,35.0,2026-07-15,1
+Khulna,Khulna,vegetables and fruits,Spinach (red),KG,48.2,2026-07-15,1
+Khulna,Kushtia,cereals and tubers,"Potatoes (Holland, white)",KG,26.3,2026-07-15,1
+Khulna,Kushtia,cereals and tubers,Rice (coarse),KG,44.5,2026-07-15,1
+Khulna,Kushtia,cereals and tubers,Wheat flour,KG,52.5,2026-08-15,1
+Khulna,Kushtia,"meat, fish and eggs",Eggs (brown),1 piece,10.8,2026-07-15,1
+Khulna,Kushtia,"meat, fish and eggs","Meat (chicken, broiler)",KG,178.3,2026-06-15,1
+Khulna,Kushtia,miscellaneous food,Sugar,KG,104.5,2026-07-15,1
+Khulna,Kushtia,oil and fats,Oil (palm),L,165.5,2026-07-15,1
+Khulna,Kushtia,oil and fats,"Oil (soybean, fortified)",L,189.5,2026-07-15,1
+Khulna,Kushtia,vegetables and fruits,Chili (green),KG,130.7,2026-07-15,1
+Khulna,Kushtia,vegetables and fruits,Gourd (bottle),KG,20.7,2026-07-15,1
+Khulna,Kushtia,vegetables and fruits,Papaya (green),KG,32.1,2026-07-15,1
+Khulna,Kushtia,vegetables and fruits,Snake gourd,KG,31.4,2026-07-15,1
+Khulna,Kushtia,vegetables and fruits,Spinach (malabar),KG,17.5,2026-07-15,1
+Khulna,Kushtia,vegetables and fruits,Spinach (red),KG,27.5,2026-07-15,1
+Khulna,Magura,cereals and tubers,Wheat flour,KG,53.8,2026-08-15,1
+Khulna,Magura,"meat, fish and eggs",Eggs (brown),1 piece,11.1,2026-07-15,1
+Khulna,Magura,miscellaneous food,Sugar,KG,106.7,2026-07-15,1
+Khulna,Magura,oil and fats,Oil (palm),L,164.5,2026-07-15,1
+Khulna,Magura,oil and fats,"Oil (soybean, fortified)",L,188.1,2026-07-15,1
+Khulna,Magura,vegetables and fruits,Chili (green),KG,142.1,2026-07-15,1
+Khulna,Magura,vegetables and fruits,Papaya (green),KG,34.1,2026-07-15,1
+Khulna,Magura,vegetables and fruits,Snake gourd,KG,36.6,2026-07-15,1
+Khulna,Magura,vegetables and fruits,Spinach (malabar),KG,22.9,2026-07-15,1
+Khulna,Magura,vegetables and fruits,Spinach (red),KG,45.2,2026-07-15,1
+Khulna,Meherpur,cereals and tubers,Rice (coarse),KG,49.6,2026-07-15,1
+Khulna,Meherpur,cereals and tubers,Wheat flour,KG,53.5,2026-08-15,1
+Khulna,Meherpur,"meat, fish and eggs",Eggs (brown),1 piece,10.7,2026-07-15,1
+Khulna,Meherpur,"meat, fish and eggs","Meat (chicken, broiler)",KG,176.1,2026-07-15,1
+Khulna,Meherpur,miscellaneous food,Sugar,KG,103.3,2026-07-15,1
+Khulna,Meherpur,oil and fats,Oil (palm),L,173.8,2026-09-15,2
+Khulna,Meherpur,oil and fats,"Oil (soybean, fortified)",L,192.2,2026-09-15,2
+Khulna,Meherpur,vegetables and fruits,Bananas (ripe),1 piece,5.6,2026-07-15,1
+Khulna,Meherpur,vegetables and fruits,Chili (green),KG,126.7,2026-07-15,1
+Khulna,Meherpur,vegetables and fruits,Gourd (bottle),KG,34.1,2026-07-15,1
+Khulna,Meherpur,vegetables and fruits,Papaya (green),KG,30.1,2026-07-15,1
+Khulna,Meherpur,vegetables and fruits,Spinach (malabar),KG,27.5,2026-07-15,1
+Khulna,Meherpur,vegetables and fruits,Spinach (red),KG,36.8,2026-07-15,1
+Khulna,Narail,cereals and tubers,"Potatoes (Holland, white)",KG,20.8,2025-12-15,1
+Khulna,Narail,cereals and tubers,Rice (coarse),KG,47.0,2026-07-15,1
+Khulna,Narail,cereals and tubers,Wheat flour,KG,58.6,2026-08-15,1
+Khulna,Narail,"meat, fish and eggs",Eggs (brown),1 piece,10.9,2026-07-15,1
+Khulna,Narail,"meat, fish and eggs","Meat (chicken, broiler)",KG,184.1,2026-07-15,1
+Khulna,Narail,miscellaneous food,Sugar,KG,104.5,2026-07-15,1
+Khulna,Narail,oil and fats,Oil (palm),L,174.5,2026-07-15,1
+Khulna,Narail,oil and fats,"Oil (soybean, fortified)",L,191.5,2026-07-15,1
+Khulna,Narail,pulses and nuts,Lentils (masur),KG,95.0,2026-07-15,1
+Khulna,Narail,vegetables and fruits,Chili (green),KG,157.3,2026-07-15,1
+Khulna,Narail,vegetables and fruits,Gourd (bottle),KG,47.1,2026-07-15,1
+Khulna,Narail,vegetables and fruits,"Onions (imported, China)",KG,81.8,2025-12-15,1
+Khulna,Narail,vegetables and fruits,Papaya (green),KG,31.8,2026-07-15,1
+Khulna,Narail,vegetables and fruits,Snake gourd,KG,49.0,2026-07-15,1
+Khulna,Satkhira,cereals and tubers,Rice (coarse),KG,50.5,2026-07-15,1
+Khulna,Satkhira,cereals and tubers,Wheat flour,KG,52.2,2026-08-15,1
+Khulna,Satkhira,"meat, fish and eggs",Eggs (brown),1 piece,10.5,2026-07-15,1
+Khulna,Satkhira,"meat, fish and eggs","Meat (chicken, broiler)",KG,189.1,2026-07-15,1
+Khulna,Satkhira,miscellaneous food,Sugar,KG,103.6,2026-07-15,2
+Khulna,Satkhira,oil and fats,Oil (palm),L,161.0,2026-07-15,1
+Khulna,Satkhira,oil and fats,"Oil (soybean, fortified)",L,183.6,2026-07-15,1
+Khulna,Satkhira,pulses and nuts,Lentils (masur),KG,92.5,2026-07-15,2
+Khulna,Satkhira,vegetables and fruits,Bananas (ripe),1 piece,5.3,2026-07-15,1
+Khulna,Satkhira,vegetables and fruits,Chili (green),KG,135.5,2026-07-15,1
+Khulna,Satkhira,vegetables and fruits,Gourd (bottle),KG,25.6,2026-07-15,1
+Khulna,Satkhira,vegetables and fruits,Papaya (green),KG,27.2,2026-07-15,1
+Khulna,Satkhira,vegetables and fruits,Snake gourd,KG,31.8,2026-07-15,1
+Khulna,Satkhira,vegetables and fruits,Spinach (malabar),KG,20.0,2026-07-15,1
+Khulna,Satkhira,vegetables and fruits,Spinach (red),KG,31.1,2026-07-15,1
+Mymensingh,Jamalpur,cereals and tubers,"Potatoes (Holland, white)",KG,12.0,2026-02-15,1
+Mymensingh,Jamalpur,cereals and tubers,Rice (coarse),KG,51.0,2026-04-15,1
+Mymensingh,Jamalpur,"meat, fish and eggs",Eggs (brown),1 piece,10.1,2026-07-15,1
+Mymensingh,Jamalpur,"meat, fish and eggs","Meat (chicken, broiler)",KG,171.6,2026-07-15,1
+Mymensingh,Jamalpur,miscellaneous food,Sugar,KG,104.1,2026-07-15,1
+Mymensingh,Jamalpur,oil and fats,Oil (palm),L,165.5,2026-07-15,1
+Mymensingh,Jamalpur,oil and fats,"Oil (soybean, fortified)",L,187.0,2026-07-15,1
+Mymensingh,Jamalpur,pulses and nuts,Lentils (masur),KG,86.8,2026-07-15,1
+Mymensingh,Jamalpur,vegetables and fruits,Chili (green),KG,152.4,2026-07-15,1
+Mymensingh,Jamalpur,vegetables and fruits,"Garlic (imported, China)",KG,131.6,2026-07-15,1
+Mymensingh,Jamalpur,vegetables and fruits,Gourd (bottle),KG,33.4,2026-07-15,1
+Mymensingh,Jamalpur,vegetables and fruits,Papaya (green),KG,28.4,2026-07-15,1
+Mymensingh,Jamalpur,vegetables and fruits,Snake gourd,KG,49.6,2026-07-15,1
+Mymensingh,Jamalpur,vegetables and fruits,Spinach (red),KG,31.4,2026-07-15,1
+Mymensingh,Mymensingh,cereals and tubers,Rice (coarse),KG,54.0,2026-07-15,1
+Mymensingh,Mymensingh,"meat, fish and eggs",Eggs (brown),1 piece,10.4,2026-07-15,2
+Mymensingh,Mymensingh,"meat, fish and eggs","Meat (chicken, broiler)",KG,171.1,2026-07-15,1
+Mymensingh,Mymensingh,miscellaneous food,Sugar,KG,102.5,2026-07-15,1
+Mymensingh,Mymensingh,oil and fats,Oil (palm),L,167.5,2026-09-15,3
+Mymensingh,Mymensingh,oil and fats,"Oil (soybean, fortified)",L,189.4,2026-09-15,3
+Mymensingh,Mymensingh,pulses and nuts,Lentils (masur),KG,93.8,2026-07-15,2
+Mymensingh,Mymensingh,vegetables and fruits,Chili (green),KG,154.4,2026-07-15,2
+Mymensingh,Mymensingh,vegetables and fruits,"Garlic (imported, China)",KG,134.9,2026-07-15,2
+Mymensingh,Mymensingh,vegetables and fruits,Papaya (green),KG,34.4,2026-07-15,2
+Mymensingh,Mymensingh,vegetables and fruits,Snake gourd,KG,55.8,2026-07-15,2
+Mymensingh,Netrakona,cereals and tubers,Rice (coarse),KG,51.2,2026-07-15,2
+Mymensingh,Netrakona,cereals and tubers,Wheat flour,KG,56.2,2026-08-15,2
+Mymensingh,Netrakona,"meat, fish and eggs",Eggs (brown),1 piece,10.5,2026-07-15,2
+Mymensingh,Netrakona,"meat, fish and eggs","Fish (live, pangasius)",KG,195.0,2026-07-15,1
+Mymensingh,Netrakona,"meat, fish and eggs","Meat (chicken, broiler)",KG,165.8,2026-07-15,1
+Mymensingh,Netrakona,miscellaneous food,Sugar,KG,103.1,2026-07-15,2
+Mymensingh,Netrakona,oil and fats,Oil (palm),L,171.8,2026-07-15,2
+Mymensingh,Netrakona,oil and fats,"Oil (soybean, fortified)",L,191.0,2026-07-15,2
+Mymensingh,Netrakona,pulses and nuts,Lentils (masur),KG,100.5,2026-07-15,2
+Mymensingh,Netrakona,vegetables and fruits,Chili (green),KG,157.8,2026-07-15,2
+Mymensingh,Netrakona,vegetables and fruits,Papaya (green),KG,27.0,2026-07-15,2
+Mymensingh,Sherpur,cereals and tubers,Wheat flour,KG,53.5,2026-08-15,1
+Mymensingh,Sherpur,"meat, fish and eggs",Eggs (brown),1 piece,10.2,2026-07-15,1
+Mymensingh,Sherpur,miscellaneous food,Sugar,KG,109.0,2026-07-15,1
+Mymensingh,Sherpur,oil and fats,Oil (palm),L,165.5,2026-07-15,1
+Mymensingh,Sherpur,oil and fats,"Oil (soybean, fortified)",L,185.9,2026-07-15,1
+Mymensingh,Sherpur,pulses and nuts,Lentils (masur),KG,119.8,2026-07-15,1
+Mymensingh,Sherpur,vegetables and fruits,Chili (green),KG,158.6,2026-07-15,1
+Mymensingh,Sherpur,vegetables and fruits,"Onions (imported, China)",KG,97.5,2025-12-15,1
+Mymensingh,Sherpur,vegetables and fruits,Papaya (green),KG,27.8,2026-07-15,1
+Mymensingh,Sherpur,vegetables and fruits,Snake gourd,KG,52.1,2025-10-15,1
+Rajshahi,Bogra,cereals and tubers,Wheat flour,KG,52.4,2026-08-15,1
+Rajshahi,Bogra,"meat, fish and eggs",Eggs (brown),1 piece,10.1,2026-07-15,1
+Rajshahi,Bogra,miscellaneous food,Sugar,KG,105.5,2026-07-15,1
+Rajshahi,Bogra,oil and fats,Oil (palm),L,163.0,2026-07-15,1
+Rajshahi,Bogra,oil and fats,"Oil (soybean, fortified)",L,189.0,2026-07-15,1
+Rajshahi,Bogra,vegetables and fruits,Bananas (ripe),1 piece,5.6,2026-07-15,1
+Rajshahi,Bogra,vegetables and fruits,Chili (green),KG,128.9,2026-07-15,1
+Rajshahi,Bogra,vegetables and fruits,"Garlic (imported, China)",KG,135.0,2026-07-15,1
+Rajshahi,Bogra,vegetables and fruits,Snake gourd,KG,55.0,2025-10-15,1
+Rajshahi,Bogra,vegetables and fruits,Spinach (malabar),KG,30.0,2026-07-15,1
+Rajshahi,Bogra,vegetables and fruits,Spinach (red),KG,40.0,2026-07-15,1
+Rajshahi,Joypurhat,cereals and tubers,Rice (coarse),KG,49.2,2026-07-15,1
+Rajshahi,Joypurhat,cereals and tubers,Wheat flour,KG,189.9,2026-08-15,1
+Rajshahi,Joypurhat,"meat, fish and eggs",Eggs (brown),1 piece,10.2,2026-07-15,1
+Rajshahi,Joypurhat,"meat, fish and eggs","Meat (chicken, broiler)",KG,169.1,2026-07-15,1
+Rajshahi,Joypurhat,miscellaneous food,Sugar,KG,107.5,2026-07-15,1
+Rajshahi,Joypurhat,oil and fats,Oil (palm),L,162.5,2026-07-15,1
+Rajshahi,Joypurhat,oil and fats,"Oil (soybean, fortified)",L,190.9,2026-07-15,1
+Rajshahi,Joypurhat,pulses and nuts,Lentils (masur),KG,95.0,2026-07-15,1
+Rajshahi,Joypurhat,vegetables and fruits,Chili (green),KG,151.6,2026-07-15,1
+Rajshahi,Joypurhat,vegetables and fruits,"Garlic (imported, China)",KG,175.0,2026-03-15,1
+Rajshahi,Joypurhat,vegetables and fruits,"Onions (imported, China)",KG,57.4,2025-12-15,1
+Rajshahi,Joypurhat,vegetables and fruits,Papaya (green),KG,30.1,2026-07-15,1
+Rajshahi,Joypurhat,vegetables and fruits,Snake gourd,KG,37.5,2026-07-15,1
+Rajshahi,Naogaon,cereals and tubers,"Potatoes (Holland, white)",KG,22.2,2025-12-15,1
+Rajshahi,Naogaon,cereals and tubers,Rice (coarse),KG,41.0,2025-10-15,1
+Rajshahi,Naogaon,cereals and tubers,Wheat flour,KG,56.2,2026-08-15,2
+Rajshahi,Naogaon,"meat, fish and eggs",Eggs (brown),1 piece,10.1,2026-07-15,2
+Rajshahi,Naogaon,"meat, fish and eggs","Fish (live, pangasius)",KG,187.5,2026-07-15,2
+Rajshahi,Naogaon,"meat, fish and eggs","Meat (chicken, broiler)",KG,164.7,2026-07-15,1
+Rajshahi,Naogaon,miscellaneous food,Sugar,KG,103.5,2026-07-15,2
+Rajshahi,Naogaon,oil and fats,"Oil (soybean, fortified)",L,186.8,2026-07-15,2
+Rajshahi,Naogaon,pulses and nuts,Lentils (masur),KG,85.0,2026-07-15,2
+Rajshahi,Naogaon,vegetables and fruits,Bananas (ripe),1 piece,9.4,2026-07-15,1
+Rajshahi,Naogaon,vegetables and fruits,Chili (green),KG,135.6,2026-07-15,2
+Rajshahi,Naogaon,vegetables and fruits,Gourd (bottle),KG,33.5,2026-07-15,1
+Rajshahi,Naogaon,vegetables and fruits,Papaya (green),KG,30.2,2026-07-15,2
+Rajshahi,Naogaon,vegetables and fruits,Snake gourd,KG,39.6,2026-07-15,1
+Rajshahi,Naogaon,vegetables and fruits,Spinach (malabar),KG,30.0,2026-07-15,2
+Rajshahi,Naogaon,vegetables and fruits,Spinach (red),KG,35.0,2026-07-15,2
+Rajshahi,Natore,cereals and tubers,Rice (coarse),KG,49.0,2026-07-15,1
+Rajshahi,Natore,cereals and tubers,Wheat flour,KG,53.0,2026-08-15,1
+Rajshahi,Natore,"meat, fish and eggs",Eggs (brown),1 piece,10.7,2026-07-15,1
+Rajshahi,Natore,"meat, fish and eggs","Meat (chicken, broiler)",KG,169.1,2026-07-15,1
+Rajshahi,Natore,miscellaneous food,Sugar,KG,104.5,2026-07-15,1
+Rajshahi,Natore,oil and fats,Oil (palm),L,168.9,2026-07-15,1
+Rajshahi,Natore,oil and fats,"Oil (soybean, fortified)",L,190.2,2026-07-15,1
+Rajshahi,Natore,vegetables and fruits,Chili (green),KG,124.4,2026-07-15,1
+Rajshahi,Natore,vegetables and fruits,Gourd (bottle),KG,27.6,2026-07-15,1
+Rajshahi,Natore,vegetables and fruits,Papaya (green),KG,20.9,2026-07-15,1
+Rajshahi,Natore,vegetables and fruits,Snake gourd,KG,26.6,2026-07-15,1
+Rajshahi,Natore,vegetables and fruits,Spinach (malabar),KG,17.8,2026-07-15,1
+Rajshahi,Natore,vegetables and fruits,Spinach (red),KG,51.4,2026-07-15,1
+Rajshahi,Nawabganj,cereals and tubers,Rice (coarse),KG,48.6,2026-07-15,2
+Rajshahi,Nawabganj,cereals and tubers,Wheat flour,KG,53.7,2026-08-15,2
+Rajshahi,Nawabganj,"meat, fish and eggs",Eggs (brown),1 piece,10.6,2026-07-15,2
+Rajshahi,Nawabganj,miscellaneous food,Sugar,KG,103.0,2026-07-15,2
+Rajshahi,Nawabganj,oil and fats,Oil (palm),L,163.0,2026-07-15,2
+Rajshahi,Nawabganj,oil and fats,"Oil (soybean, fortified)",L,183.0,2026-07-15,2
+Rajshahi,Nawabganj,vegetables and fruits,Chili (green),KG,135.2,2026-07-15,2
+Rajshahi,Nawabganj,vegetables and fruits,"Garlic (imported, China)",KG,133.8,2026-07-15,2
+Rajshahi,Nawabganj,vegetables and fruits,"Onions (imported, China)",KG,44.9,2026-01-15,1
+Rajshahi,Nawabganj,vegetables and fruits,Papaya (green),KG,25.2,2026-07-15,2
+Rajshahi,Nawabganj,vegetables and fruits,Snake gourd,KG,30.0,2026-07-15,1
+Rajshahi,Nawabganj,vegetables and fruits,Spinach (malabar),KG,20.9,2026-07-15,1
+Rajshahi,Nawabganj,vegetables and fruits,Spinach (red),KG,30.4,2026-07-15,2
+Rajshahi,Pabna,"meat, fish and eggs",Eggs (brown),1 piece,10.9,2026-07-15,1
+Rajshahi,Pabna,"meat, fish and eggs","Fish (live, pangasius)",KG,190.0,2026-07-15,1
+Rajshahi,Pabna,"meat, fish and eggs","Meat (chicken, broiler)",KG,181.8,2026-07-15,1
+Rajshahi,Pabna,miscellaneous food,Sugar,KG,103.5,2026-07-15,1
+Rajshahi,Pabna,oil and fats,Oil (palm),L,167.4,2026-07-15,1
+Rajshahi,Pabna,oil and fats,"Oil (soybean, fortified)",L,188.4,2026-07-15,1
+Rajshahi,Pabna,vegetables and fruits,Chili (green),KG,134.1,2026-07-15,1
+Rajshahi,Pabna,vegetables and fruits,Papaya (green),KG,26.1,2026-07-15,1
+Rajshahi,Pabna,vegetables and fruits,Spinach (malabar),KG,23.3,2026-07-15,1
+Rajshahi,Pabna,vegetables and fruits,Spinach (red),KG,45.9,2026-07-15,1
+Rajshahi,Rajshahi,cereals and tubers,"Potatoes (Holland, white)",KG,62.5,2026-07-15,1
+Rajshahi,Rajshahi,cereals and tubers,Wheat flour,KG,55.9,2026-08-15,3
+Rajshahi,Rajshahi,"meat, fish and eggs",Eggs (brown),1 piece,10.5,2026-07-15,3
+Rajshahi,Rajshahi,"meat, fish and eggs","Fish (live, pangasius)",KG,235.0,2026-07-15,2
+Rajshahi,Rajshahi,miscellaneous food,Sugar,KG,102.5,2026-07-15,3
+Rajshahi,Rajshahi,oil and fats,Oil (palm),L,164.5,2026-07-15,2
+Rajshahi,Rajshahi,oil and fats,"Oil (soybean, fortified)",L,185.5,2026-07-15,3
+Rajshahi,Rajshahi,pulses and nuts,Lentils (masur),KG,92.5,2026-07-15,2
+Rajshahi,Rajshahi,vegetables and fruits,Chili (green),KG,168.6,2026-07-15,2
+Rajshahi,Rajshahi,vegetables and fruits,"Garlic (imported, China)",KG,130.0,2026-07-15,2
+Rajshahi,Rajshahi,vegetables and fruits,"Onions (imported, China)",KG,70.0,2026-07-15,1
+Rajshahi,Rajshahi,vegetables and fruits,Papaya (green),KG,32.2,2026-07-15,3
+Rajshahi,Rajshahi,vegetables and fruits,Snake gourd,KG,38.5,2026-07-15,2
+Rajshahi,Rajshahi,vegetables and fruits,Spinach (malabar),KG,24.0,2026-07-15,2
+Rajshahi,Rajshahi,vegetables and fruits,Spinach (red),KG,29.1,2026-07-15,2
+Rajshahi,Sirajganj,cereals and tubers,Wheat flour,KG,53.5,2025-10-15,1
+Rajshahi,Sirajganj,"meat, fish and eggs",Eggs (brown),1 piece,11.2,2025-10-15,1
+Rajshahi,Sirajganj,"meat, fish and eggs","Fish (live, pangasius)",KG,325.0,2025-10-15,1
+Rajshahi,Sirajganj,miscellaneous food,Sugar,KG,107.5,2025-10-15,1
+Rajshahi,Sirajganj,oil and fats,Oil (palm),L,157.0,2026-09-15,2
+Rajshahi,Sirajganj,oil and fats,"Oil (soybean, fortified)",L,180.0,2026-09-15,2
+Rajshahi,Sirajganj,pulses and nuts,Lentils (masur),KG,107.5,2025-10-15,1
+Rajshahi,Sirajganj,vegetables and fruits,Chili (green),KG,148.3,2025-10-15,1
+Rajshahi,Sirajganj,vegetables and fruits,"Garlic (imported, China)",KG,135.0,2025-10-15,1
+Rajshahi,Sirajganj,vegetables and fruits,Gourd (bottle),KG,45.0,2025-10-15,1
+Rajshahi,Sirajganj,vegetables and fruits,Papaya (green),KG,19.0,2025-10-15,1
+Rangpur,Dinajpur,cereals and tubers,Rice (coarse),KG,43.5,2026-07-15,1
+Rangpur,Dinajpur,cereals and tubers,Wheat flour,KG,49.6,2026-08-15,2
+Rangpur,Dinajpur,"meat, fish and eggs",Eggs (brown),1 piece,10.2,2026-07-15,2
+Rangpur,Dinajpur,"meat, fish and eggs","Meat (chicken, broiler)",KG,178.0,2026-07-15,1
+Rangpur,Dinajpur,miscellaneous food,Sugar,KG,103.2,2026-07-15,2
+Rangpur,Dinajpur,oil and fats,Oil (palm),L,174.2,2026-07-15,2
+Rangpur,Dinajpur,oil and fats,"Oil (soybean, fortified)",L,193.4,2026-07-15,2
+Rangpur,Dinajpur,pulses and nuts,Lentils (masur),KG,87.6,2026-07-15,2
+Rangpur,Dinajpur,vegetables and fruits,Chili (green),KG,139.3,2026-07-15,2
+Rangpur,Dinajpur,vegetables and fruits,Papaya (green),KG,33.6,2026-07-15,2
+Rangpur,Dinajpur,vegetables and fruits,Snake gourd,KG,32.3,2026-07-15,2
+Rangpur,Gaibandha,"meat, fish and eggs",Eggs (brown),1 piece,10.1,2026-07-15,2
+Rangpur,Gaibandha,miscellaneous food,Sugar,KG,106.5,2026-07-15,2
+Rangpur,Gaibandha,oil and fats,Oil (palm),L,169.0,2026-07-15,2
+Rangpur,Gaibandha,oil and fats,"Oil (soybean, fortified)",L,189.0,2026-07-15,2
+Rangpur,Gaibandha,pulses and nuts,Lentils (masur),KG,93.8,2026-07-15,2
+Rangpur,Gaibandha,vegetables and fruits,Chili (green),KG,142.4,2026-07-15,2
+Rangpur,Gaibandha,vegetables and fruits,Papaya (green),KG,23.2,2026-07-15,2
+Rangpur,Gaibandha,vegetables and fruits,Snake gourd,KG,24.7,2026-07-15,1
+Rangpur,Kurigram,cereals and tubers,Rice (coarse),KG,45.2,2026-07-15,2
+Rangpur,Kurigram,cereals and tubers,Wheat flour,KG,53.5,2026-08-15,1
+Rangpur,Kurigram,"meat, fish and eggs",Eggs (brown),1 piece,10.3,2026-07-15,2
+Rangpur,Kurigram,"meat, fish and eggs","Meat (chicken, broiler)",KG,170.7,2026-07-15,1
+Rangpur,Kurigram,miscellaneous food,Sugar,KG,103.2,2026-07-15,2
+Rangpur,Kurigram,oil and fats,Oil (palm),L,173.8,2026-07-15,2
+Rangpur,Kurigram,oil and fats,"Oil (soybean, fortified)",L,199.0,2026-07-15,2
+Rangpur,Kurigram,pulses and nuts,Lentils (masur),KG,95.1,2026-07-15,2
+Rangpur,Kurigram,vegetables and fruits,Chili (green),KG,167.1,2026-07-15,2
+Rangpur,Kurigram,vegetables and fruits,Gourd (bottle),KG,48.8,2026-07-15,1
+Rangpur,Kurigram,vegetables and fruits,"Onions (imported, China)",KG,43.0,2026-03-15,1
+Rangpur,Kurigram,vegetables and fruits,Papaya (green),KG,29.4,2026-07-15,2
+Rangpur,Kurigram,vegetables and fruits,Spinach (malabar),KG,53.5,2026-07-15,1
+Rangpur,Lalmonirhat,cereals and tubers,Wheat flour,KG,53.9,2026-08-15,1
+Rangpur,Lalmonirhat,"meat, fish and eggs",Eggs (brown),1 piece,9.8,2026-07-15,1
+Rangpur,Lalmonirhat,"meat, fish and eggs","Meat (chicken, broiler)",KG,168.2,2026-07-15,1
+Rangpur,Lalmonirhat,oil and fats,"Oil (soybean, fortified)",L,191.6,2026-09-15,2
+Rangpur,Lalmonirhat,pulses and nuts,Lentils (masur),KG,86.4,2026-07-15,1
+Rangpur,Lalmonirhat,vegetables and fruits,Chili (green),KG,163.4,2026-07-15,1
+Rangpur,Lalmonirhat,vegetables and fruits,"Onions (imported, China)",KG,58.2,2026-01-15,1
+Rangpur,Lalmonirhat,vegetables and fruits,Papaya (green),KG,29.8,2026-07-15,1
+Rangpur,Lalmonirhat,vegetables and fruits,Snake gourd,KG,40.8,2026-07-15,1
+Rangpur,Lalmonirhat,vegetables and fruits,Spinach (malabar),KG,23.0,2026-07-15,1
+Rangpur,Lalmonirhat,vegetables and fruits,Spinach (red),KG,39.4,2026-07-15,1
+Rangpur,Nilphamari,cereals and tubers,Wheat flour,KG,52.5,2026-08-15,1
+Rangpur,Nilphamari,"meat, fish and eggs",Eggs (brown),1 piece,10.5,2026-07-15,1
+Rangpur,Nilphamari,miscellaneous food,Sugar,KG,102.5,2026-07-15,1
+Rangpur,Nilphamari,pulses and nuts,Lentils (masur),KG,99.0,2026-07-15,1
+Rangpur,Nilphamari,vegetables and fruits,Chili (green),KG,131.9,2026-07-15,1
+Rangpur,Nilphamari,vegetables and fruits,Papaya (green),KG,32.3,2026-07-15,1
+Rangpur,Nilphamari,vegetables and fruits,Snake gourd,KG,27.5,2026-07-15,1
+Rangpur,Panchagarh,"meat, fish and eggs",Eggs (brown),1 piece,10.3,2026-07-15,1
+Rangpur,Panchagarh,"meat, fish and eggs","Fish (live, pangasius)",KG,174.8,2026-07-15,1
+Rangpur,Panchagarh,miscellaneous food,Sugar,KG,107.5,2026-07-15,1
+Rangpur,Panchagarh,oil and fats,Oil (palm),L,171.8,2026-07-15,1
+Rangpur,Panchagarh,oil and fats,"Oil (soybean, fortified)",L,182.1,2026-07-15,1
+Rangpur,Panchagarh,vegetables and fruits,Chili (green),KG,152.4,2026-07-15,1
+Rangpur,Panchagarh,vegetables and fruits,"Onions (imported, China)",KG,25.5,2026-02-15,1
+Rangpur,Panchagarh,vegetables and fruits,Papaya (green),KG,28.6,2026-07-15,1
+Rangpur,Panchagarh,vegetables and fruits,Snake gourd,KG,39.0,2026-07-15,1
+Rangpur,Panchagarh,vegetables and fruits,Spinach (malabar),KG,20.3,2026-07-15,1
+Rangpur,Panchagarh,vegetables and fruits,Spinach (red),KG,28.7,2026-07-15,1
+Rangpur,Rangpur,cereals and tubers,Rice (coarse),KG,44.5,2026-07-15,2
+Rangpur,Rangpur,cereals and tubers,Wheat flour,KG,53.2,2026-08-15,2
+Rangpur,Rangpur,"meat, fish and eggs",Eggs (brown),1 piece,10.1,2026-07-15,2
+Rangpur,Rangpur,"meat, fish and eggs","Meat (chicken, broiler)",KG,173.0,2026-07-15,1
+Rangpur,Rangpur,miscellaneous food,Sugar,KG,107.5,2026-07-15,1
+Rangpur,Rangpur,oil and fats,Oil (palm),L,171.1,2026-07-15,2
+Rangpur,Rangpur,oil and fats,"Oil (soybean, fortified)",L,191.8,2026-07-15,2
+Rangpur,Rangpur,pulses and nuts,Lentils (masur),KG,96.4,2026-07-15,2
+Rangpur,Rangpur,vegetables and fruits,Chili (green),KG,139.2,2026-07-15,2
+Rangpur,Rangpur,vegetables and fruits,"Garlic (imported, China)",KG,182.5,2026-07-15,2
+Rangpur,Rangpur,vegetables and fruits,"Onions (imported, China)",KG,55.9,2026-01-15,1
+Rangpur,Rangpur,vegetables and fruits,Papaya (green),KG,35.1,2026-07-15,2
+Rangpur,Rangpur,vegetables and fruits,Snake gourd,KG,49.0,2026-07-15,2
+Rangpur,Thakurgaon,cereals and tubers,"Potatoes (Holland, white)",KG,14.9,2025-12-15,1
+Rangpur,Thakurgaon,cereals and tubers,Wheat flour,KG,48.5,2026-08-15,1
+Rangpur,Thakurgaon,"meat, fish and eggs",Eggs (brown),1 piece,10.1,2026-07-15,1
+Rangpur,Thakurgaon,miscellaneous food,Sugar,KG,105.0,2026-07-15,1
+Rangpur,Thakurgaon,oil and fats,Oil (palm),L,162.8,2026-07-15,1
+Rangpur,Thakurgaon,oil and fats,"Oil (soybean, fortified)",L,192.1,2026-07-15,1
+Rangpur,Thakurgaon,pulses and nuts,Lentils (masur),KG,112.5,2026-07-15,1
+Rangpur,Thakurgaon,vegetables and fruits,Chili (green),KG,143.0,2026-07-15,1
+Rangpur,Thakurgaon,vegetables and fruits,"Onions (imported, China)",KG,43.5,2026-02-15,1
+Rangpur,Thakurgaon,vegetables and fruits,Papaya (green),KG,21.0,2026-07-15,1
+Rangpur,Thakurgaon,vegetables and fruits,Snake gourd,KG,26.4,2026-07-15,1
+Rangpur,Thakurgaon,vegetables and fruits,Spinach (malabar),KG,22.6,2026-07-15,1
+Rangpur,Thakurgaon,vegetables and fruits,Spinach (red),KG,24.1,2026-07-15,1
+Sylhet,Habiganj,cereals and tubers,"Potatoes (Holland, white)",KG,25.4,2025-12-15,1
+Sylhet,Habiganj,cereals and tubers,Wheat flour,KG,54.5,2026-08-15,2
+Sylhet,Habiganj,"meat, fish and eggs",Eggs (brown),1 piece,12.3,2026-07-15,2
+Sylhet,Habiganj,"meat, fish and eggs","Fish (live, pangasius)",KG,185.0,2026-07-15,1
+Sylhet,Habiganj,oil and fats,Oil (palm),L,165.0,2026-07-15,1
+Sylhet,Habiganj,oil and fats,"Oil (soybean, fortified)",L,172.5,2026-07-15,1
+Sylhet,Habiganj,vegetables and fruits,Chili (green),KG,156.0,2026-07-15,2
+Sylhet,Habiganj,vegetables and fruits,"Garlic (imported, China)",KG,143.6,2026-07-15,1
+Sylhet,Habiganj,vegetables and fruits,"Onions (imported, China)",KG,65.9,2026-01-15,1
+Sylhet,Habiganj,vegetables and fruits,Papaya (green),KG,32.5,2026-07-15,2
+Sylhet,Habiganj,vegetables and fruits,Snake gourd,KG,56.7,2026-07-15,2
+Sylhet,Habiganj,vegetables and fruits,Spinach (malabar),KG,32.5,2025-12-15,1
+Sylhet,Habiganj,vegetables and fruits,Spinach (red),KG,27.5,2026-05-15,1
+Sylhet,Maulvibazar,cereals and tubers,Rice (coarse),KG,44.5,2026-07-15,1
+Sylhet,Maulvibazar,cereals and tubers,Wheat flour,KG,57.5,2026-08-15,1
+Sylhet,Maulvibazar,"meat, fish and eggs",Eggs (brown),1 piece,11.3,2026-07-15,1
+Sylhet,Maulvibazar,"meat, fish and eggs","Meat (chicken, broiler)",KG,172.7,2026-07-15,1
+Sylhet,Maulvibazar,miscellaneous food,Sugar,KG,104.5,2026-07-15,1
+Sylhet,Maulvibazar,oil and fats,Oil (palm),L,189.0,2026-07-15,1
+Sylhet,Maulvibazar,pulses and nuts,Lentils (masur),KG,88.1,2026-07-15,1
+Sylhet,Maulvibazar,vegetables and fruits,Chili (green),KG,176.4,2026-07-15,1
+Sylhet,Maulvibazar,vegetables and fruits,"Garlic (imported, China)",KG,126.6,2026-07-15,1
+Sylhet,Maulvibazar,vegetables and fruits,"Onions (imported, China)",KG,83.9,2026-02-15,1
+Sylhet,Maulvibazar,vegetables and fruits,Papaya (green),KG,32.7,2026-07-15,1
+Sylhet,Maulvibazar,vegetables and fruits,Snake gourd,KG,46.5,2026-07-15,1
+Sylhet,Maulvibazar,vegetables and fruits,Spinach (malabar),KG,45.3,2026-07-15,1
+Sylhet,Maulvibazar,vegetables and fruits,Spinach (red),KG,58.5,2026-06-15,1
+Sylhet,Sunamganj,cereals and tubers,"Potatoes (Holland, white)",KG,44.4,2026-07-15,1
+Sylhet,Sunamganj,cereals and tubers,Rice (coarse),KG,47.0,2026-07-15,1
+Sylhet,Sunamganj,cereals and tubers,Wheat flour,KG,62.5,2026-08-15,1
+Sylhet,Sunamganj,"meat, fish and eggs",Eggs (brown),1 piece,11.9,2026-07-15,1
+Sylhet,Sunamganj,"meat, fish and eggs","Fish (live, pangasius)",KG,197.1,2026-07-15,1
+Sylhet,Sunamganj,"meat, fish and eggs","Meat (chicken, broiler)",KG,183.8,2026-07-15,1
+Sylhet,Sunamganj,miscellaneous food,Sugar,KG,103.3,2026-07-15,1
+Sylhet,Sunamganj,oil and fats,Oil (palm),L,168.5,2026-07-15,1
+Sylhet,Sunamganj,oil and fats,"Oil (soybean, fortified)",L,149.5,2026-07-15,1
+Sylhet,Sunamganj,pulses and nuts,Lentils (masur),KG,87.5,2026-07-15,1
+Sylhet,Sunamganj,vegetables and fruits,Chili (green),KG,186.6,2026-07-15,1
+Sylhet,Sunamganj,vegetables and fruits,"Garlic (imported, China)",KG,136.4,2026-07-15,1
+Sylhet,Sunamganj,vegetables and fruits,"Onions (imported, China)",KG,29.0,2026-07-15,1
+Sylhet,Sunamganj,vegetables and fruits,Papaya (green),KG,41.9,2026-07-15,1
+Sylhet,Sunamganj,vegetables and fruits,Snake gourd,KG,61.4,2026-07-15,1
+Sylhet,Sunamganj,vegetables and fruits,Spinach (malabar),KG,46.8,2026-07-15,1
+Sylhet,Sunamganj,vegetables and fruits,Spinach (red),KG,45.0,2026-07-15,1
+Sylhet,Sylhet,cereals and tubers,"Potatoes (Holland, white)",KG,17.5,2026-03-15,1
+Sylhet,Sylhet,cereals and tubers,Rice (coarse),KG,54.0,2026-07-15,2
+Sylhet,Sylhet,cereals and tubers,Wheat flour,KG,60.0,2026-08-15,3
+Sylhet,Sylhet,"meat, fish and eggs",Eggs (brown),1 piece,11.5,2026-07-15,3
+Sylhet,Sylhet,"meat, fish and eggs","Fish (live, pangasius)",KG,243.8,2026-07-15,2
+Sylhet,Sylhet,"meat, fish and eggs","Meat (chicken, broiler)",KG,178.1,2026-02-15,1
+Sylhet,Sylhet,miscellaneous food,Sugar,KG,107.5,2026-07-15,3
+Sylhet,Sylhet,oil and fats,Oil (palm),L,168.0,2026-07-15,3
+Sylhet,Sylhet,oil and fats,"Oil (soybean, fortified)",L,185.0,2026-07-15,2
+Sylhet,Sylhet,pulses and nuts,Lentils (masur),KG,105.0,2026-07-15,3
+Sylhet,Sylhet,vegetables and fruits,Bananas (ripe),1 piece,6.3,2026-07-15,2
+Sylhet,Sylhet,vegetables and fruits,Chili (green),KG,188.6,2026-07-15,3
+Sylhet,Sylhet,vegetables and fruits,"Garlic (imported, China)",KG,135.0,2026-07-15,3
+Sylhet,Sylhet,vegetables and fruits,Gourd (bottle),KG,35.0,2026-07-15,1
+Sylhet,Sylhet,vegetables and fruits,"Onions (imported, China)",KG,59.1,2026-05-15,2
+Sylhet,Sylhet,vegetables and fruits,Papaya (green),KG,49.0,2026-07-15,2
+Sylhet,Sylhet,vegetables and fruits,Snake gourd,KG,49.8,2026-07-15,3
+Sylhet,Sylhet,vegetables and fruits,Spinach (malabar),KG,45.0,2026-07-15,2
+Sylhet,Sylhet,vegetables and fruits,Spinach (red),KG,45.0,2026-07-15,1
