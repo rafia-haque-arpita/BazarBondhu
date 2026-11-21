@@ -290,4 +290,127 @@ def split_into_days(plan, days=7):
             total_cost=round(sum(x["cost"] for x in day_items), 1),
         ))
     return daily_plans
+summary = dict(
+        total=round(total, 1), left=round(budget - total, 1),
+        energy_pct=round(100 * plan["kcal"].sum() / need_k),
+        protein_pct=round(100 * plan["protein"].sum() / need_p),
+        variety_count=len(plan), total_foods=n,
+        variety_pct=round(100 * len(plan) / n),
+        best_reward=round(best_r, 3), episodes=episodes,
+        tot_kcal=float(plan["kcal"].sum()), tot_protein=float(plan["protein"].sum()),
+    )
+    return plan, summary, history
 
+
+# ============================================================
+# 3. DAY-BY-DAY BREAKDOWN
+# ============================================================
+
+_DAYS = ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+
+
+def split_into_days(plan, days=7):
+    """Split a weekly RL plan into day-by-day meal suggestions.
+
+    Strategy: rotate foods across days ensuring each day has items from
+    multiple food groups.  Uses round-robin assignment with group-aware
+    balancing so that different days emphasise different foods.
+    """
+    if plan is None or plan.empty or days < 1:
+        return []
+
+    # Categorise plan items by food group
+    groups: dict[str, list] = {}
+    for _, row in plan.iterrows():
+        g = FOODS.get(row["product"], {}).get("group", "other")
+        groups.setdefault(g, []).append(row)
+
+    daily_plans = []
+    for d in range(days):
+        day_items = []
+        for group_name in ["staple", "protein", "veg", "oil", "spice", "other"]:
+            items = groups.get(group_name, [])
+            if not items:
+                continue
+            for idx, item in enumerate(items):
+                base_share = 1.0 / days
+                # Emphasise a different item each day for variety
+                if (d + idx) % max(len(items), 1) == 0:
+                    share = min(base_share * 1.4, 1.0)
+                else:
+                    share = base_share * (1.0 - 0.4 / max(len(items) - 1, 1))
+
+                day_qty = round(float(item["qty"]) * share, 3)
+                if day_qty < 0.001:
+                    continue
+                day_items.append(dict(
+                    product=item["product"], item=item["item"],
+                    qty=day_qty, unit=item["unit"],
+                    price=item["price"],
+                    cost=round(day_qty * item["price"], 1),
+                    group=FOODS.get(item["product"], {}).get("group", "other"),
+                ))
+        daily_plans.append(dict(
+            day=d + 1,
+            day_name=_DAYS[d % 7],
+            items=day_items,
+            total_cost=round(sum(x["cost"] for x in day_items), 1),
+        ))
+    return daily_plans
+
+
+def split_into_days(plan, days=7):
+    """Split a weekly RL plan into day-by-day meal suggestions.
+    
+    Strategy: rotate foods across days ensuring each day has:
+    - At least 1 staple (rice/wheat/potato)
+    - At least 1 protein source
+    - At least 1 vegetable
+    Uses round-robin assignment with group-aware balancing.
+    """
+    if plan is None or plan.empty or days < 1:
+        return []
+    
+    from nutrition import FOODS
+    
+    # Categorise plan items by food group
+    groups = {}
+    for _, row in plan.iterrows():
+        g = FOODS.get(row["product"], {}).get("group", "other")
+        groups.setdefault(g, []).append(row)
+    
+    daily_plans = []
+    for d in range(days):
+        day_items = []
+        for group_name in ["staple", "protein", "veg", "oil", "spice", "other"]:
+            items = groups.get(group_name, [])
+            if not items:
+                continue
+            # Round-robin: each day picks a different starting item
+            for idx, item in enumerate(items):
+                # Distribute qty across days - rotate emphasis
+                # Primary day gets more, others get baseline
+                base_share = 1.0 / days
+                # Give slight variety: emphasise different items on different days
+                if (d + idx) % max(len(items), 1) == 0:
+                    share = min(base_share * 1.4, 1.0)
+                else:
+                    share = base_share * (1.0 - 0.4 / max(len(items) - 1, 1))
+                
+                day_qty = round(float(item["qty"]) * share, 3)
+                if day_qty < 0.001:
+                    continue
+                day_items.append(dict(
+                    product=item["product"],
+                    item=item["item"],
+                    qty=day_qty,
+                    unit=item["unit"],
+                    price=item["price"],
+                    cost=round(day_qty * item["price"], 1),
+                    group=FOODS.get(item["product"], {}).get("group", "other"),
+                ))
+        daily_plans.append(dict(
+            day=d + 1,
+            day_name=["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"][d % 7],
+            items=day_items,
+            total_cost=round(sum(x["cost"] for x in day_items), 1),
