@@ -1,4 +1,4 @@
-"""Bilingual UI strings for BazarBondhu — English and Bangla."""
+# Language localization and bilingual dictionary (Bengali & English)"""Bilingual UI strings for BazarBondhu — English and Bangla."""
 
 STRINGS = {
     "en": {
