@@ -1,3 +1,4 @@
+# Language localization and translation module
 # Language localization and bilingual dictionary (Bengali & English)"""Bilingual UI strings for BazarBondhu — English and Bangla."""
 
 STRINGS = {
