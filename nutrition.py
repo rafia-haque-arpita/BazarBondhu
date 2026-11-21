@@ -1,4 +1,4 @@
-# Nutrition values are PER 100 g of the edible food (approximate, typical food-table values).
+# Calorie and dietary nutrition calculation module# Nutrition values are PER 100 g of the edible food (approximate, typical food-table values).
 # Replace them with the Bangladesh Food Composition Table before you submit.
 # g    = grams in one purchase unit (1 kg = 1000 g, 1 litre of oil about 920 g, 1 egg about 50 g)
 # yld  = edible share after peel, bone and shell
