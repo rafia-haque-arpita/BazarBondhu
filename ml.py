@@ -1,3 +1,4 @@
+# Baseline regression training pipeline for price prediction
 """AI / ML features. Everything here learns from the price CSV."""
 from functools import lru_cache
 import numpy as np
