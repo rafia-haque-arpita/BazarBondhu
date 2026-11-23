@@ -314,3 +314,157 @@ add_para(doc,
 doc.add_page_break()
 
 
+# ═══════════════════════════════════════════════════════════════════════════════
+# 3. OBJECTIVES
+# ═══════════════════════════════════════════════════════════════════════════════
+add_heading(doc, "3. Objectives", level=1)
+
+add_para(doc,
+    "The primary objective of BazarBondhu is to democratize access to food price intelligence "
+    "and AI-driven nutrition planning for Bangladeshi households. The specific objectives are:")
+
+objectives = [
+    "Build a searchable, district-level market price browser covering 32 food items across all 64 districts of Bangladesh.",
+    "Implement a Linear Programming (LP) budget optimizer that calculates the cheapest nutritionally complete grocery basket for any family size and budget.",
+    "Deploy a Reinforcement Learning (RL) agent that generates varied, realistic weekly meal plans — balancing cost, nutrition, and food diversity.",
+    "Train and expose seven machine-learning models (anomaly detection, price forecasting, neural network, market clustering, meal recommendation, receipt scanning, and price alerting) for user-facing analysis.",
+    "Provide a fair-price checker that tells users in real time whether a quoted price is within the normal range for their district.",
+    "Support both English and Bangla (Bengali) throughout the interface, making the tool accessible to all literacy levels.",
+    "Package the application for fully offline use — launchable with a single double-click on any Windows PC.",
+    "Allow users to upload their own price data (CSV) to keep the system current without developer involvement.",
+]
+for i, obj in enumerate(objectives, 1):
+    p = doc.add_paragraph(style="List Bullet")
+    p.paragraph_format.space_after = Pt(5)
+    r = p.add_run(f"{obj}")
+    r.font.size = Pt(11)
+
+doc.add_page_break()
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 4. DATA SOURCE
+# ═══════════════════════════════════════════════════════════════════════════════
+add_heading(doc, "4. Data Source", level=1)
+
+add_para(doc,
+    "The price data used in BazarBondhu is sourced from the Department of Agricultural "
+    "Marketing (DAM), Government of Bangladesh — the same official body that publishes "
+    "the weekly commodity price bulletins used by policymakers, NGOs, and researchers "
+    "across the country.")
+
+add_heading(doc, "4.1  Dataset Characteristics", level=2)
+
+# Data table
+tbl = doc.add_table(rows=6, cols=2)
+tbl.alignment = WD_TABLE_ALIGNMENT.LEFT
+tbl.style = "Table Grid"
+headers = ["Attribute", "Details"]
+rows_data = [
+    ["Source", "Department of Agricultural Marketing (DAM), Bangladesh"],
+    ["Geographic Coverage", "8 divisions, 64 districts across Bangladesh"],
+    ["Food Items", "32 essential commodities (staples, proteins, vegetables, oils, spices)"],
+    ["Price Field", "Price in BDT (Bangladeshi Taka) per standard purchase unit (kg, litre, piece)"],
+    ["Date Field", "Monthly price recording date (price_date)"],
+    ["Markets Field", "Number of markets surveyed per district for each item"],
+]
+for i, (attr, val) in enumerate(rows_data):
+    row = tbl.rows[i]
+    row.cells[0].text = attr
+    row.cells[1].text = val
+    set_cell_bg(row.cells[0], "DCFCE7" if i % 2 == 0 else "F0FDF4")
+    for cell in row.cells:
+        for para in cell.paragraphs:
+            for run in para.runs:
+                run.font.size = Pt(10)
+doc.add_paragraph().paragraph_format.space_after = Pt(8)
+
+add_heading(doc, "4.2  Food Categories", level=2)
+add_para(doc, "The 32 food items span six nutritional groups:")
+categories = [
+    ("Staples (4 items):", " Rice, wheat flour, potatoes — the caloric backbone of Bangladeshi diets."),
+    ("Proteins (6 items):", " Lentils, eggs, chicken, fish, beef, dried fish — covering both animal and plant protein sources."),
+    ("Vegetables (14 items):", " Spinach, bottle gourd, eggplant, tomato, papaya, pumpkin, and more — micronutrient-rich seasonal vegetables."),
+    ("Oils (2 items):", " Soybean oil and palm oil — essential for caloric density and fat-soluble vitamins."),
+    ("Spices (4 items):", " Onion, garlic, green chilli, turmeric — flavour and minor micronutrient contributors."),
+    ("Others (2 items):", " Sugar, banana — supplementary energy sources."),
+]
+for bold, rest in categories:
+    p = doc.add_paragraph(style="List Bullet")
+    p.paragraph_format.space_after = Pt(4)
+    r1 = p.add_run(bold); r1.bold = True; r1.font.size = Pt(11)
+    r2 = p.add_run(rest); r2.font.size = Pt(11)
+
+add_heading(doc, "4.3  Nutrition Values", level=2)
+add_para(doc,
+    "Nutritional values (energy in kcal, protein, carbohydrates, fat, and dietary fibre "
+    "per 100 g of edible food) are drawn from standard food composition tables and cross-checked "
+    "against the Bangladesh Food Composition Table (BFCT). They account for edible yield "
+    "(e.g., bone removal in chicken, shell in eggs) to give accurate per-purchase-unit values. "
+    "These are stored in nutrition.py and serve as the constraint coefficients in the "
+    "Linear Programming optimizer.")
+
+add_colored_box(doc,
+    "📸  Figure 2 – BazarBondhu displays real food photos (rice, eggs, chicken, fish, etc.) "
+    "as card thumbnails inside the Market tab grid. Photos are stored in the images/ folder "
+    "of the project and rendered via base64 embedding in the Streamlit HTML.",
+    bg="F0FDF4")
+
+doc.add_page_break()
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 5. METHODOLOGY
+# ═══════════════════════════════════════════════════════════════════════════════
+add_heading(doc, "5. Methodology", level=1)
+
+add_para(doc,
+    "BazarBondhu uses a layered architecture that separates data ingestion, AI modelling, "
+    "and the user interface into discrete, independently testable modules. The diagram below "
+    "summarises the data and control flow.")
+
+# Architecture diagram (text-based since we can't embed SVG in docx)
+add_colored_box(doc,
+    "System Architecture (simplified):\n\n"
+    "  prices.csv  ──►  data.py (load & cache)  ──►  planner.py (LP optimizer)\n"
+    "                                           ──►  ml.py (AI models: GBR, KMeans, TF-IDF)\n"
+    "                                           ──►  ml_advanced.py (IsoForest, Ridge, MLP, RL)\n"
+    "                                           ──►  recommender.py (cosine similarity, RL agent)\n"
+    "                                                    │\n"
+    "                                                    ▼\n"
+    "                                              app.py + ui.py  (Streamlit UI)\n"
+    "                                              lang.py (EN / BN translations)",
+    bg="F0FDF4")
+
+add_heading(doc, "5.1  Data Preprocessing", level=2)
+add_para(doc,
+    "Raw price data is loaded from prices.csv via pandas in data.py. Preprocessing steps include:")
+for step in [
+    "Date parsing — price_date is parsed as a datetime object for temporal operations.",
+    "Missing price imputation — for districts with no recorded price, a Gradient Boosting Regressor (GBR) trained on division, product category, and national median fills the gap.",
+    "Unit normalisation — local Bangladeshi units (seer ≈ 0.933 kg, pao ≈ 0.233 kg, maund ≈ 37.32 kg) are mapped to SI units for consistent nutritional calculation.",
+    "Edible yield adjustment — raw purchase quantities are multiplied by a per-food yield factor (e.g., 0.65 for chicken after deboning) to get the edible gram weight used in nutrition calculations.",
+]:
+    add_bullet(doc, step)
+
+add_heading(doc, "5.2  Budget Optimizer — Linear Programming (LP)", level=2)
+add_para(doc,
+    "The core of the budget planning feature is a Linear Programming (LP) model solved by "
+    "scipy.optimize.linprog with the HiGHS interior-point solver. The formulation is:")
+
+add_colored_box(doc,
+    "Minimize:     Σ (price_i × qty_i)                     [total grocery cost]\n\n"
+    "Subject to:\n"
+    "  • Σ (kcal_i × qty_i)    ≥  daily_kcal_need × days    [energy requirement]\n"
+    "  • Σ (protein_i × qty_i) ≥  daily_protein_need × days [protein requirement]\n"
+    "  • qty_i ≥ min_i  and  qty_i ≤ max_i                  [per-food bounds]\n"
+    "  • qty_i ≥ 0                                           [non-negativity]",
+    bg="F0FDF4")
+
+add_para(doc,
+    "Energy and protein requirements are calculated from WHO/FAO reference values: "
+    "2,100 kcal/day for adults and 1,400 kcal/day for children, with 50 g and 30 g "
+    "of protein respectively. Shadow prices from the LP solution are also surfaced in "
+    "the AI Lab tab to show the marginal cost of each unit of nutrition.")
+
+add_heading(doc, "5.3  Reinforcement Learning Diet Planner", level=2)
