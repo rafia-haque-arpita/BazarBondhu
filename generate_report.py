@@ -766,3 +766,4 @@ add_colored_box(doc,
 # ─── SAVE ─────────────────────────────────────────────────────────────────────
 doc.save(OUT)
 print(f"\nReport saved to:\n    {OUT}\n")
+# Automated DOCX project report generator script
