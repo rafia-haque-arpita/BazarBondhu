@@ -132,3 +132,4 @@ def market_zones():
                         "price_index": ((np.exp(level.reindex(piv.index).values) - 1) * 100).round(1)})
     out["division"] = out["district"].map(df.drop_duplicates("district").set_index("district")["division"])
     return out.sort_values("price_index"), float(silhouette_score(piv.values, km.labels_))
+# End of ML forecasting module
