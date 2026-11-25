@@ -1,4 +1,5 @@
-# Main Streamlit application for BazarBondhu                                      
+# Main Streamlit application for BazarBondhu  
+# Integrates ML price forecasting, nutrition planner, and AI recommender                                    
 import pandas as pd
 import streamlit as st
 from data import load_prices
