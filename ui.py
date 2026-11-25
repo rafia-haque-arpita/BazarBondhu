@@ -387,4 +387,5 @@ div[data-baseweb="select"] > div:focus-within,
 .feat .ft { font-size: .84rem; font-weight: 700; color: #fff; margin-bottom: 4px; }
 .feat .fd { font-size: .72rem; opacity: .75; color: #fff; line-height: 1.45; }
 
-/
+/git add ui.py
+git commit -m "style(ui): setup custom CSS styling and theme helpers"
